@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>双生拟态</title>
+<style>
+/*__FONT__*/
+/* 孔版印刷：米色纸上只有黑、朱红、钴蓝三色。镜面以上用红，以下用蓝。 */
+:root {
+  --paper: #F4EAD6;
+  --ink: #171412;
+  --red: #F2603A;        /* 上半场：原稿 */
+  --blue: #2D44D8;       /* 下半场：印过去的那一面 */
+  --font-display: "ZCOOL KuaiLe", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-num: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", "Hiragino Maru Gothic ProN", "Nunito", system-ui, sans-serif;
+  --my: 50%;             /* 镜面在屏幕上的高度，由脚本写入 */
+  color-scheme: light;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; margin: 0; overflow: hidden; background: var(--paper); color: var(--ink);
+  font-family: var(--font-display); touch-action: none; user-select: none; -webkit-user-select: none; overscroll-behavior: none; }
+#cv { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+
+/* 四角的按钮：黑色的圆，后面露出一条错开的色边（上面红，下面蓝） */
+body[data-mode="title"] .corner { visibility: hidden; }
+.corner { position: fixed; display: flex; gap: 12px; align-items: center; z-index: 5; }
+#tl { top: max(14px, env(safe-area-inset-top)); left: max(12px, env(safe-area-inset-left)); }
+#tr { top: max(14px, env(safe-area-inset-top)); right: max(14px, env(safe-area-inset-right)); }
+#bl { bottom: max(14px, env(safe-area-inset-bottom)); left: max(12px, env(safe-area-inset-left)); }
+/* 拟态键跟着棋盘走：竖屏在棋盘正下方居中；横屏和电脑在棋盘右边、正好压在镜面那条线上。位置由脚本算好写进 --kx / --ky */
+#br { left: var(--kx, 50%); top: var(--ky, 90%); transform: translate(-50%, -50%); }
+body:not(.land) #br { margin-top: calc(0px - env(safe-area-inset-bottom, 0px)); }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; padding: 0; }
+.btn { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; position: relative;
+  background: var(--face, var(--ink)); color: var(--paper); box-shadow: var(--ox) var(--oy) 0 var(--plate);
+  transition: transform .08s, box-shadow .08s; }
+.btn:active, .btn.down { transform: translate(var(--ox), var(--oy)); box-shadow: 0 0 0 var(--plate); }
+.btn:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+.btn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.day { --plate: var(--red); --ox: 3px; --oy: -3px; }
+.night { --plate: var(--blue); --ox: 3px; --oy: 3px; }
+#levelBtn { width: auto; border-radius: 12px; padding: 0 14px 0 11px; gap: 8px; display: flex; font: 800 23px/1 var(--font-num); }
+#steps { font: 800 18px/1 var(--font-num); color: var(--ink); min-width: 3ch; font-variant-numeric: tabular-nums; }
+/* 拟态键：一枚红色的印，上面画着“一团 → 方块” */
+#mimic { width: 88px; height: 88px; --face: var(--red); --plate: var(--ink); --ox: -3px; --oy: 3px; }
+#mimic svg { width: 52px; height: 52px; fill: currentColor; stroke: none; }
+#mimic::before, #undo::before { content: ""; position: absolute; border-radius: 50%; pointer-events: none; opacity: 0; }
+#mimic::before { inset: -11px; border: 3px dashed var(--ink); }
+#mimic.ready::before { opacity: 1; animation: spin 9s linear infinite; }                                   /* 能拟态：外面转一圈虚线 */
+#mimic.hinted::before { opacity: 1; border-style: solid; animation: pulse .55s ease-in-out infinite; }    /* 提示：下一步是拟态 */
+#mimic.teach { animation: teach .9s ease-in-out infinite; }                                              /* 还没按过拟态键的人：整颗键一下一下地鼓 */
+#mimic.teach::before { opacity: 1; border-style: solid; animation: pulse .9s ease-in-out infinite; }
+#undo::before { inset: -8px; border: 3px solid var(--red); }
+#undo.glow::before { opacity: 1; animation: pulse .9s ease-in-out infinite; }                              /* 走进死路：该撤销了 */
+#mimic.nope, .btn.nope { animation: nope .28s; }
+.key { position: absolute; right: -8px; bottom: -9px; font: 600 11px/1 ui-monospace, Menlo, Consolas, monospace; padding: 3px 5px; border-radius: 5px;
+  background: var(--paper); color: var(--ink); border: 1.5px solid var(--ink); display: none; }
+body.kbd .key { display: block; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes teach { 0%, 100% { scale: 1; } 50% { scale: 1.13; } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.14); } }
+@keyframes nope { 0%, 100% { translate: 0; } 25% { translate: -5px; } 75% { translate: 5px; } }
+
+/* 过关条：横跨镜面 */
+#win { position: fixed; left: 50%; top: var(--my); transform: translate(-50%, -50%) scale(.8); z-index: 8; display: flex; align-items: center; gap: 14px;
+  padding: 10px 14px 10px 20px; border-radius: 16px; background: var(--paper); border: 3px solid var(--ink); box-shadow: 5px -5px 0 var(--red), -5px 5px 0 var(--blue);
+  opacity: 0; pointer-events: none; transition: opacity .18s, transform .22s cubic-bezier(.2, 1.5, .4, 1); white-space: nowrap; }
+#win.show { opacity: 1; pointer-events: auto; transform: translate(-50%, -50%) scale(1); }
+#winSteps { font: 800 30px/1 var(--font-num); }
+#winSteps small { font: 400 16px/1 var(--font-display); margin-left: 4px; }
+#winPar { font-size: 14px; margin-top: 5px; }
+#winStar { width: 32px; height: 32px; fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linejoin: round; }
+#winStar.on { fill: var(--red); }
+#win .btn { --plate: var(--blue); --ox: 3px; --oy: 3px; }
+#next { --face: var(--red); --plate: var(--ink) !important; width: 58px; border-radius: 23px; }
+
+/* 标题页和选关页：同样被镜面分成上下两半 */
+.sheet { position: fixed; inset: 0; z-index: 10; display: none; }
+.sheet.show { display: block; }
+.sheet .up, .sheet .down { position: absolute; left: 0; right: 0; overflow: hidden; background: var(--paper); }
+.sheet .up { top: 0; height: var(--my); }
+.sheet .down { top: var(--my); bottom: 0; }
+#title .up, #title .down { background: transparent; }
+#title h1 { position: absolute; left: 0; right: 0; margin: 0; text-align: center; font-weight: 400; font-size: clamp(40px, min(13vw, 17vh), 96px); letter-spacing: .08em; line-height: 1; color: var(--ink); }
+#title .up h1 { bottom: calc(var(--tc, 80px) * 1.12 + 22px); text-shadow: .045em -.045em 0 var(--red); }
+#title .down h1 { top: calc(var(--tc, 80px) * 1.12 + 22px); text-shadow: .045em -.045em 0 var(--blue); transform: scaleY(-1); }   /* 印过去的那一面：上下翻过来 */
+#title .credit { position: absolute; z-index: 2; left: 12px; right: 12px; top: max(8px, env(safe-area-inset-top)); text-align: center; color: var(--ink); opacity: .55; font-size: 11px; line-height: 1.4; pointer-events: none; }   /* 音乐的署名（CC 授权要求署名） */
+#title .go { position: absolute; left: 0; right: 0; bottom: max(26px, env(safe-area-inset-bottom)); text-align: center; color: var(--paper); font-size: 17px; letter-spacing: .3em; animation: breathe 2s ease-in-out infinite; }
+#title .go span { background: var(--ink); padding: 7px 12px 7px 16px; border-radius: 8px; }
+@keyframes breathe { 50% { opacity: .45; } }
+@media (max-height: 480px) { #title .go { left: auto; right: max(22px, env(safe-area-inset-right)); bottom: auto; top: 24px; } }   /* 屏幕矮（横着拿手机）：提示挪到镜面右下，不压着标题 */
+
+#levels::after { content: ""; position: absolute; left: 0; right: 0; top: calc(var(--my) - 8px); height: 16px; pointer-events: none;
+  background: linear-gradient(var(--red) 0 2px, transparent 2px 4.5px, var(--ink) 4.5px 11.5px, transparent 11.5px 14px, var(--blue) 14px 16px); }
+#levels .up { display: flex; align-items: flex-end; justify-content: center; padding: 0 16px 24px; }
+#levels .down { display: flex; align-items: flex-start; justify-content: center; padding: 24px 16px 0; }
+.rows { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; width: min(100%, 420px); }
+@media (max-height: 520px) { .rows { width: min(100%, 760px); gap: 10px 14px; } .chip { height: 46px; } }   /* 屏幕矮：关卡多了以后一行多放几个，免得叠出屏幕 */
+.up .rows { flex-wrap: wrap-reverse; --plate: var(--red); --oy: -3px; } .down .rows { --plate: var(--blue); --oy: 3px; }
+.chip { flex: 0 0 60px; height: 52px; border-radius: 12px; font: 800 22px/1 var(--font-num); position: relative; display: grid; place-items: center;
+  border: 2.5px solid var(--ink); background: var(--paper); color: var(--ink); box-shadow: 3px var(--oy) 0 var(--plate); }
+.chip:active { transform: translate(3px, var(--oy)); box-shadow: none; }
+.chip:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.chip.done { background: var(--ink); color: var(--paper); }
+#levels.many .rows { gap: 10px; }
+#levels.many .chip { flex-basis: 50px; height: 42px; border-radius: 10px; font-size: 19px; }
+@media (max-height: 520px) { #levels.many .rows { width: min(100%, 820px); gap: 8px 10px; } #levels.many .chip { flex-basis: 48px; height: 36px; font-size: 17px; } }
+.chip.cur::after { content: ""; position: absolute; inset: -8px; border-radius: 18px; border: 2.5px dashed var(--ink); }
+.chip .star { position: absolute; top: -10px; right: -8px; width: 20px; height: 20px; fill: var(--plate); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; display: none; }
+.chip.best .star { display: block; }
+#closeLevels { position: absolute; top: max(14px, env(safe-area-inset-top)); right: max(14px, env(safe-area-inset-right)); z-index: 2; }
+@media (prefers-reduced-motion: reduce) { #mimic.ready::before, #mimic.hinted::before, #mimic.teach, #mimic.teach::before, #undo.glow::before, #title .go { animation: none; } }
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div class="corner" id="tl">
+  <button class="btn day" id="levelBtn" aria-label="选关">
+    <svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>
+    <span id="levelNo">01</span>
+  </button>
+  <span id="steps" aria-label="步数">0</span>
+</div>
+<div class="corner" id="tr">
+  <button class="btn day" id="hint" aria-label="提示下一步"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.300 1 2.200h5.200c0-.9.4-1.700 1-2.200A6 6 0 0 0 12 3z"/></svg><span class="key">H</span></button>
+  <button class="btn day" id="sound" aria-label="声音开关"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path id="sndOn" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path id="sndOff" d="M16 9.500l5 5M21 9.500l-5 5" style="display:none"/></svg><span class="key">M</span></button>
+</div>
+<div class="corner" id="bl">
+  <button class="btn night" id="undo" aria-label="撤销一步"><svg viewBox="0 0 24 24"><path d="M8 5L3.500 9.500 8 14"/><path d="M4 9.500h10a6 6 0 0 1 0 12h-3"/></svg><span class="key">Z</span></button>
+  <button class="btn night" id="restart" aria-label="重来"><svg viewBox="0 0 24 24"><path d="M19.500 12a7.500 7.500 0 1 1-2.400-5.500"/><path d="M19.800 3.500v4.200h-4.200"/></svg><span class="key">R</span></button>
+</div>
+<div class="corner" id="br">
+  <button class="btn" id="mimic" aria-label="拟态">
+    <svg viewBox="0 0 44 44"><path d="M11.8 17.1C14.7 17.1 16.3 19.8 18.4 20.9C20.1 21.9 22.7 22.5 22.7 25.1C22.7 27.5 21.6 29.0 19.9 29.0C17.8 29.0 16.9 27.7 16.1 27.7C15.2 27.7 14.7 29.0 12.6 29.0C10.7 29.0 10.1 27.7 9.3 27.7C8.5 27.7 7.7 29.0 5.8 29.0C4.4 29.0 3.7 27.7 3.7 25.8C3.7 21.4 6.9 17.1 11.8 17.1z"/><path d="M25 19.500l3.200 3.500-3.200 3.500" fill="none" stroke="currentColor" stroke-width="2.200"/><path d="M33 16.500h5.500l3.500 3.300v7.200a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2v-8.500a2 2 0 0 1 2-2z"/></svg>
+    <span class="key">空格</span>
+  </button>
+</div>
+
+<div id="win" role="status">
+  <div><div id="winSteps">0<small>步</small></div><div id="winPar">最少 0 步</div></div>
+  <svg id="winStar" viewBox="0 0 24 24"><path d="M12 2.500l2.900 6 6.600.9-4.800 4.600 1.200 6.500L12 17.400 6.100 20.500l1.200-6.500L2.500 9.400l6.600-.9z"/></svg>
+  <button class="btn" id="again" aria-label="再玩这一关"><svg viewBox="0 0 24 24"><path d="M19.500 12a7.500 7.500 0 1 1-2.400-5.500"/><path d="M19.800 3.500v4.200h-4.200"/></svg></button>
+  <button class="btn" id="next" aria-label="下一关"><svg viewBox="0 0 24 24"><path d="M5 12h13M12.500 6l6 6-6 6"/></svg></button>
+</div>
+
+<div class="sheet show" id="title">
+  <div class="up"><h1>双生拟态</h1></div>
+  <div class="down"><h1 aria-hidden="true">双生拟态</h1><div class="go" id="go"><span>点一下开始</span></div></div>
+  <div class="credit">音乐：贝多芬《第七交响曲》第二乐章 · 大提琴 John Michel · 来自 Wikimedia Commons，CC 授权</div>
+</div>
+
+<div class="sheet" id="levels">
+  <button class="btn day" id="closeLevels" aria-label="关闭"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="up"><div class="rows" id="rowsUp"></div></div>
+  <div class="down"><div class="rows" id="rowsDown"></div></div>
+</div>
+
+<script>
+/*__ENGINE__*/
+/*__LEVELS__*/
+/*__PARS__*/
+/*__RISO__*/
+/*__GAME__*/
+</script>
+</body>
+</html>
