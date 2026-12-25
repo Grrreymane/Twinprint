@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>双生拟态</title>
+<style>
+/* ZCOOL KuaiLe, Copyright 2018 The ZCOOL KuaiLe Project Authors (https://github.com/googlefonts/zcool-kuaile), SIL Open Font License 1.1 (https://openfontlicense.org). 只含本页用到的字。 */
+@font-face { font-family: "ZCOOL KuaiLe"; src: url(data:font/woff2;base64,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) format("woff2"); font-display: block; }
+/* 孔版印刷：米色纸上只有黑、朱红、钴蓝三色。镜面以上用红，以下用蓝。 */
+:root {
+  --paper: #F4EAD6;
+  --ink: #171412;
+  --red: #F2603A;        /* 上半场：原稿 */
+  --blue: #2D44D8;       /* 下半场：印过去的那一面 */
+  --font-display: "ZCOOL KuaiLe", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+  --font-num: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", "Hiragino Maru Gothic ProN", "Nunito", system-ui, sans-serif;
+  --my: 50%;             /* 镜面在屏幕上的高度，由脚本写入 */
+  color-scheme: light;
+}
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+html, body { height: 100%; margin: 0; overflow: hidden; background: var(--paper); color: var(--ink);
+  font-family: var(--font-display); touch-action: none; user-select: none; -webkit-user-select: none; overscroll-behavior: none; }
+#cv { position: fixed; inset: 0; width: 100%; height: 100%; display: block; }
+
+/* 四角的按钮：黑色的圆，后面露出一条错开的色边（上面红，下面蓝） */
+body[data-mode="title"] .corner { visibility: hidden; }
+.corner { position: fixed; display: flex; gap: 12px; align-items: center; z-index: 5; }
+#tl { top: max(14px, env(safe-area-inset-top)); left: max(12px, env(safe-area-inset-left)); }
+#tr { top: max(14px, env(safe-area-inset-top)); right: max(14px, env(safe-area-inset-right)); }
+#bl { bottom: max(14px, env(safe-area-inset-bottom)); left: max(12px, env(safe-area-inset-left)); }
+/* 拟态键跟着棋盘走：竖屏在棋盘正下方居中；横屏和电脑在棋盘右边、正好压在镜面那条线上。位置由脚本算好写进 --kx / --ky */
+#br { left: var(--kx, 50%); top: var(--ky, 90%); transform: translate(-50%, -50%); }
+body:not(.land) #br { margin-top: calc(0px - env(safe-area-inset-bottom, 0px)); }
+button { font: inherit; color: inherit; cursor: pointer; border: 0; background: none; padding: 0; }
+.btn { width: 46px; height: 46px; border-radius: 50%; display: grid; place-items: center; position: relative;
+  background: var(--face, var(--ink)); color: var(--paper); box-shadow: var(--ox) var(--oy) 0 var(--plate);
+  transition: transform .08s, box-shadow .08s; }
+.btn:active, .btn.down { transform: translate(var(--ox), var(--oy)); box-shadow: 0 0 0 var(--plate); }
+.btn:focus-visible { outline: 3px solid var(--blue); outline-offset: 4px; }
+.btn svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+.day { --plate: var(--red); --ox: 3px; --oy: -3px; }
+.night { --plate: var(--blue); --ox: 3px; --oy: 3px; }
+#levelBtn { width: auto; border-radius: 12px; padding: 0 14px 0 11px; gap: 8px; display: flex; font: 800 23px/1 var(--font-num); }
+#steps { font: 800 18px/1 var(--font-num); color: var(--ink); min-width: 3ch; font-variant-numeric: tabular-nums; }
+/* 拟态键：一枚红色的印，上面画着“一团 → 方块” */
+#mimic { width: 88px; height: 88px; --face: var(--red); --plate: var(--ink); --ox: -3px; --oy: 3px; }
+#mimic svg { width: 52px; height: 52px; fill: currentColor; stroke: none; }
+#mimic::before, #undo::before { content: ""; position: absolute; border-radius: 50%; pointer-events: none; opacity: 0; }
+#mimic::before { inset: -11px; border: 3px dashed var(--ink); }
+#mimic.ready::before { opacity: 1; animation: spin 9s linear infinite; }                                   /* 能拟态：外面转一圈虚线 */
+#mimic.hinted::before { opacity: 1; border-style: solid; animation: pulse .55s ease-in-out infinite; }    /* 提示：下一步是拟态 */
+#mimic.teach { animation: teach .9s ease-in-out infinite; }                                              /* 还没按过拟态键的人：整颗键一下一下地鼓 */
+#mimic.teach::before { opacity: 1; border-style: solid; animation: pulse .9s ease-in-out infinite; }
+#undo::before { inset: -8px; border: 3px solid var(--red); }
+#undo.glow::before { opacity: 1; animation: pulse .9s ease-in-out infinite; }                              /* 走进死路：该撤销了 */
+#mimic.nope, .btn.nope { animation: nope .28s; }
+.key { position: absolute; right: -8px; bottom: -9px; font: 600 11px/1 ui-monospace, Menlo, Consolas, monospace; padding: 3px 5px; border-radius: 5px;
+  background: var(--paper); color: var(--ink); border: 1.5px solid var(--ink); display: none; }
+body.kbd .key { display: block; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@keyframes teach { 0%, 100% { scale: 1; } 50% { scale: 1.13; } }
+@keyframes pulse { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.14); } }
+@keyframes nope { 0%, 100% { translate: 0; } 25% { translate: -5px; } 75% { translate: 5px; } }
+
+/* 过关条：横跨镜面 */
+#win { position: fixed; left: 50%; top: var(--my); transform: translate(-50%, -50%) scale(.8); z-index: 8; display: flex; align-items: center; gap: 14px;
+  padding: 10px 14px 10px 20px; border-radius: 16px; background: var(--paper); border: 3px solid var(--ink); box-shadow: 5px -5px 0 var(--red), -5px 5px 0 var(--blue);
+  opacity: 0; pointer-events: none; transition: opacity .18s, transform .22s cubic-bezier(.2, 1.5, .4, 1); white-space: nowrap; }
+#win.show { opacity: 1; pointer-events: auto; transform: translate(-50%, -50%) scale(1); }
+#winSteps { font: 800 30px/1 var(--font-num); }
+#winSteps small { font: 400 16px/1 var(--font-display); margin-left: 4px; }
+#winPar { font-size: 14px; margin-top: 5px; }
+#winStar { width: 32px; height: 32px; fill: none; stroke: var(--ink); stroke-width: 2.2; stroke-linejoin: round; }
+#winStar.on { fill: var(--red); }
+#win .btn { --plate: var(--blue); --ox: 3px; --oy: 3px; }
+#next { --face: var(--red); --plate: var(--ink) !important; width: 58px; border-radius: 23px; }
+
+/* 标题页和选关页：同样被镜面分成上下两半 */
+.sheet { position: fixed; inset: 0; z-index: 10; display: none; }
+.sheet.show { display: block; }
+.sheet .up, .sheet .down { position: absolute; left: 0; right: 0; overflow: hidden; background: var(--paper); }
+.sheet .up { top: 0; height: var(--my); }
+.sheet .down { top: var(--my); bottom: 0; }
+#title .up, #title .down { background: transparent; }
+#title h1 { position: absolute; left: 0; right: 0; margin: 0; text-align: center; font-weight: 400; font-size: clamp(40px, min(13vw, 17vh), 96px); letter-spacing: .08em; line-height: 1; color: var(--ink); }
+#title .up h1 { bottom: calc(var(--tc, 80px) * 1.12 + 22px); text-shadow: .045em -.045em 0 var(--red); }
+#title .down h1 { top: calc(var(--tc, 80px) * 1.12 + 22px); text-shadow: .045em -.045em 0 var(--blue); transform: scaleY(-1); }   /* 印过去的那一面：上下翻过来 */
+#title .credit { position: absolute; z-index: 2; left: 12px; right: 12px; top: max(8px, env(safe-area-inset-top)); text-align: center; color: var(--ink); opacity: .55; font-size: 11px; line-height: 1.4; pointer-events: none; }   /* 音乐的署名（CC 授权要求署名） */
+#title .go { position: absolute; left: 0; right: 0; bottom: max(26px, env(safe-area-inset-bottom)); text-align: center; color: var(--paper); font-size: 17px; letter-spacing: .3em; animation: breathe 2s ease-in-out infinite; }
+#title .go span { background: var(--ink); padding: 7px 12px 7px 16px; border-radius: 8px; }
+@keyframes breathe { 50% { opacity: .45; } }
+@media (max-height: 480px) { #title .go { left: auto; right: max(22px, env(safe-area-inset-right)); bottom: auto; top: 24px; } }   /* 屏幕矮（横着拿手机）：提示挪到镜面右下，不压着标题 */
+
+#levels::after { content: ""; position: absolute; left: 0; right: 0; top: calc(var(--my) - 8px); height: 16px; pointer-events: none;
+  background: linear-gradient(var(--red) 0 2px, transparent 2px 4.5px, var(--ink) 4.5px 11.5px, transparent 11.5px 14px, var(--blue) 14px 16px); }
+#levels .up { display: flex; align-items: flex-end; justify-content: center; padding: 0 16px 24px; }
+#levels .down { display: flex; align-items: flex-start; justify-content: center; padding: 24px 16px 0; }
+.rows { display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; width: min(100%, 420px); }
+@media (max-height: 520px) { .rows { width: min(100%, 760px); gap: 10px 14px; } .chip { height: 46px; } }   /* 屏幕矮：关卡多了以后一行多放几个，免得叠出屏幕 */
+.up .rows { flex-wrap: wrap-reverse; --plate: var(--red); --oy: -3px; } .down .rows { --plate: var(--blue); --oy: 3px; }
+.chip { flex: 0 0 60px; height: 52px; border-radius: 12px; font: 800 22px/1 var(--font-num); position: relative; display: grid; place-items: center;
+  border: 2.5px solid var(--ink); background: var(--paper); color: var(--ink); box-shadow: 3px var(--oy) 0 var(--plate); }
+.chip:active { transform: translate(3px, var(--oy)); box-shadow: none; }
+.chip:focus-visible { outline: 3px solid var(--blue); outline-offset: 3px; }
+.chip.done { background: var(--ink); color: var(--paper); }
+#levels.many .rows { gap: 10px; }
+#levels.many .chip { flex-basis: 50px; height: 42px; border-radius: 10px; font-size: 19px; }
+@media (max-height: 520px) { #levels.many .rows { width: min(100%, 820px); gap: 8px 10px; } #levels.many .chip { flex-basis: 48px; height: 36px; font-size: 17px; } }
+.chip.cur::after { content: ""; position: absolute; inset: -8px; border-radius: 18px; border: 2.5px dashed var(--ink); }
+.chip .star { position: absolute; top: -10px; right: -8px; width: 20px; height: 20px; fill: var(--plate); stroke: var(--ink); stroke-width: 2; stroke-linejoin: round; display: none; }
+.chip.best .star { display: block; }
+#closeLevels { position: absolute; top: max(14px, env(safe-area-inset-top)); right: max(14px, env(safe-area-inset-right)); z-index: 2; }
+@media (prefers-reduced-motion: reduce) { #mimic.ready::before, #mimic.hinted::before, #mimic.teach, #mimic.teach::before, #undo.glow::before, #title .go { animation: none; } }
+</style>
+</head>
+<body>
+<canvas id="cv"></canvas>
+
+<div class="corner" id="tl">
+  <button class="btn day" id="levelBtn" aria-label="选关">
+    <svg viewBox="0 0 24 24"><rect x="4" y="4" width="6" height="6" rx="1.5"/><rect x="14" y="4" width="6" height="6" rx="1.5"/><rect x="4" y="14" width="6" height="6" rx="1.5"/><rect x="14" y="14" width="6" height="6" rx="1.5"/></svg>
+    <span id="levelNo">01</span>
+  </button>
+  <span id="steps" aria-label="步数">0</span>
+</div>
+<div class="corner" id="tr">
+  <button class="btn day" id="hint" aria-label="提示下一步"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.6 10.8c.6.5 1 1.300 1 2.200h5.200c0-.9.4-1.700 1-2.200A6 6 0 0 0 12 3z"/></svg><span class="key">H</span></button>
+  <button class="btn day" id="sound" aria-label="声音开关"><svg viewBox="0 0 24 24"><path d="M4 9.500v5h3.500L12 18.500v-13L7.500 9.500z"/><path id="sndOn" d="M15.500 9a4.200 4.200 0 0 1 0 6M18 6.500a8 8 0 0 1 0 11"/><path id="sndOff" d="M16 9.500l5 5M21 9.500l-5 5" style="display:none"/></svg><span class="key">M</span></button>
+</div>
+<div class="corner" id="bl">
+  <button class="btn night" id="undo" aria-label="撤销一步"><svg viewBox="0 0 24 24"><path d="M8 5L3.500 9.500 8 14"/><path d="M4 9.500h10a6 6 0 0 1 0 12h-3"/></svg><span class="key">Z</span></button>
+  <button class="btn night" id="restart" aria-label="重来"><svg viewBox="0 0 24 24"><path d="M19.500 12a7.500 7.500 0 1 1-2.400-5.500"/><path d="M19.800 3.500v4.200h-4.200"/></svg><span class="key">R</span></button>
+</div>
+<div class="corner" id="br">
+  <button class="btn" id="mimic" aria-label="拟态">
+    <svg viewBox="0 0 44 44"><path d="M11.8 17.1C14.7 17.1 16.3 19.8 18.4 20.9C20.1 21.9 22.7 22.5 22.7 25.1C22.7 27.5 21.6 29.0 19.9 29.0C17.8 29.0 16.9 27.7 16.1 27.7C15.2 27.7 14.7 29.0 12.6 29.0C10.7 29.0 10.1 27.7 9.3 27.7C8.5 27.7 7.7 29.0 5.8 29.0C4.4 29.0 3.7 27.7 3.7 25.8C3.7 21.4 6.9 17.1 11.8 17.1z"/><path d="M25 19.500l3.200 3.500-3.200 3.500" fill="none" stroke="currentColor" stroke-width="2.200"/><path d="M33 16.500h5.500l3.500 3.300v7.200a2 2 0 0 1-2 2h-7a2 2 0 0 1-2-2v-8.500a2 2 0 0 1 2-2z"/></svg>
+    <span class="key">空格</span>
+  </button>
+</div>
+
+<div id="win" role="status">
+  <div><div id="winSteps">0<small>步</small></div><div id="winPar">最少 0 步</div></div>
+  <svg id="winStar" viewBox="0 0 24 24"><path d="M12 2.500l2.900 6 6.600.9-4.800 4.600 1.200 6.500L12 17.400 6.100 20.500l1.200-6.500L2.500 9.400l6.600-.9z"/></svg>
+  <button class="btn" id="again" aria-label="再玩这一关"><svg viewBox="0 0 24 24"><path d="M19.500 12a7.500 7.500 0 1 1-2.400-5.500"/><path d="M19.800 3.500v4.200h-4.200"/></svg></button>
+  <button class="btn" id="next" aria-label="下一关"><svg viewBox="0 0 24 24"><path d="M5 12h13M12.500 6l6 6-6 6"/></svg></button>
+</div>
+
+<div class="sheet show" id="title">
+  <div class="up"><h1>双生拟态</h1></div>
+  <div class="down"><h1 aria-hidden="true">双生拟态</h1><div class="go" id="go"><span>点一下开始</span></div></div>
+  <div class="credit">音乐：贝多芬《第七交响曲》第二乐章 · 大提琴 John Michel · 来自 Wikimedia Commons，CC 授权</div>
+</div>
+
+<div class="sheet" id="levels">
+  <button class="btn day" id="closeLevels" aria-label="关闭"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <div class="up"><div class="rows" id="rowsUp"></div></div>
+  <div class="down"><div class="rows" id="rowsDown"></div></div>
+</div>
+
+<script>
+// 双生拟态 · 规则引擎（浏览器和 Node 共用）
+// 坐标用“本地坐标”：y = 0 是贴着镜面的那一行，y 越大离镜面越远。
+// 两个半场收到同一个本地指令；下半场只是画的时候上下翻过来。
+const Engine = (() => {
+  const BLOB = 0, STONE = 1, BALL = 2, BIRD = 3, REV = 4;   // REV：反着走的那个形态，左右颠倒
+  const FLOOR = 0, WALL = 1, PIT = 2, GAP = 3, PLATE = 4, DOOR = 5, EXIT = 6, SAMPLE = 7, VOID = 8, SLICK = 9, CRACK = 10, TYPE = 11;
+  const DIRS = { L: [-1, 0], R: [1, 0], A: [0, 1], T: [0, -1] };
+  const ACTIONS = ['L', 'R', 'A', 'T', 'M'];
+  const SAMPLE_CH = { s: STONE, o: BALL, v: BIRD, r: REV };
+  const ONCE_CH = { S: STONE, O: BALL, V: BIRD, R: REV };   // 大写：有裂纹的样本，学一次就碎
+  // 铅字（v0.8）：地图里连着的一串 `*` 是一个词，词写在关卡的 type 里。挨着它按拟态，就变成这个词说的东西。
+  // 真身从左往右读；倒影在镜子里，读出来是反的（TOP 读成 POT）；反着走的形态再反一次。读出来不是词表里的词，就当没有样本。
+  const WORDS = { ROCK: STONE, POT: STONE, TOP: BALL, BAT: BIRD };
+  // 词块（v0.9，照 Baba Is You）：地上能推的词，排成“名词 IS 性质”就是一条规则，只管这半边。
+  // 真身从左往右、从远到近读；倒影在镜子里，横着是从右往左读（竖着在本地坐标里和真身一样，画面上看是从下往上）。
+  // 有词块的关里，墙要有 WALL IS STOP 才挡路；墨池默认只有鸟能过，INK IS OPEN 谁都能走、INK IS STOP 鸟也过不去；
+  // 门默认看压板，DOOR IS OPEN 一直开、DOOR IS STOP 一直关；出口一直算终点，X IS WIN（或 X IS EXIT）让 X 也算终点；EXIT IS STOP 封住出口。
+  const NOUNS = ['WALL', 'INK', 'DOOR', 'EXIT'], PROPS = ['STOP', 'OPEN', 'WIN'];
+  const flip = w => w.split('').reverse().join('');
+  // 会变的格子（有裂纹的地砖、有裂纹的样本）各占状态里掩码 m 的一位：1 = 已经塌了 / 已经碎了。
+
+  function parse(def) {
+    const top = def.top, bot = def.bot;
+    const H = top.length, W = top[0].length;
+    if (bot.length !== H) throw new Error('上下半场行数不同: ' + def.id);
+    const t = [new Uint8Array(W * H), new Uint8Array(W * H)];
+    const c = [new Uint8Array(W * H), new Uint8Array(W * H)];
+    const d = [new Uint8Array(W * H), new Uint8Array(W * H)];   // 这一格在掩码里是第几位（从 1 数起，0 = 不会变）
+    const wd = [new Int8Array(W * H).fill(-1), new Int8Array(W * H).fill(-1)], words = [[], []];   // 铅字：每格属于第几个词；每个词的字和格子
+    const wo = [[], []], wp0 = [[], []];   // 词块：每个词块是什么词、开局在哪一格（地图里写数字 1~9，对应关卡的 wl 列表）
+    let nd = 0;
+    const start = [-1, -1], exit = [-1, -1];
+    let channels = 0;
+    for (let h = 0; h < 2; h++) {
+      // 铅字按地图上写的样子排：从上到下一行行、每行从左往右，一串连着的 * 是一个词
+      const rows = h === 0 ? top : bot, list = ((def.type || {})[h === 0 ? 'top' : 'bot']) || [];
+      for (let r = 0; r < H; r++) { const y = h === 0 ? H - 1 - r : r, row = rows[r]; let x = 0;
+        while (x < W) { if (row[x] !== '*') { x++; continue; } const k = words[h].length, w = list[k], cells = [];
+          while (x < W && row[x] === '*') { cells.push(y * W + x); wd[h][y * W + x] = k; x++; }
+          if (!w || w.length !== cells.length) throw new Error('铅字的词和格数对不上: ' + def.id + ' ' + (w || '(缺)'));
+          words[h].push({ w, cells }); } }
+      for (let y = 0; y < H; y++) {
+        const row = h === 0 ? top[H - 1 - y] : bot[y];
+        if (row.length !== W) throw new Error('行宽不一致: ' + def.id + ' / ' + row);
+        for (let x = 0; x < W; x++) {
+          const ch = row[x], i = y * W + x;
+          if (ch === '.') t[h][i] = FLOOR;
+          else if (ch === '#') t[h][i] = WALL;
+          else if (ch === '_' || ch === ' ') t[h][i] = VOID;
+          else if (ch === '~') t[h][i] = PIT;
+          else if (ch === '=') t[h][i] = GAP;
+          else if (ch === ':') t[h][i] = SLICK;
+          else if (ch === 'x') { t[h][i] = CRACK; d[h][i] = ++nd; }
+          else if (ch === '*') t[h][i] = TYPE;
+          else if (ch >= '1' && ch <= '9') { const w = (def.wl || [])[ch.charCodeAt(0) - 49]; if (!w) throw new Error('词块没写在 wl 里: ' + def.id + ' ' + ch); t[h][i] = FLOOR; wo[h].push(w); wp0[h].push(i); }
+          else if (ch === 'E') { t[h][i] = EXIT; exit[h] = i; }
+          else if (ch === 'P') { t[h][i] = FLOOR; start[h] = i; }
+          else if (ch in SAMPLE_CH) { t[h][i] = SAMPLE; c[h][i] = SAMPLE_CH[ch]; }
+          else if (ch in ONCE_CH) { t[h][i] = SAMPLE; c[h][i] = ONCE_CH[ch]; d[h][i] = ++nd; }
+          else if (ch >= 'a' && ch <= 'd') { t[h][i] = PLATE; c[h][i] = ch.charCodeAt(0) - 97; channels = Math.max(channels, c[h][i] + 1); }
+          else if (ch >= 'A' && ch <= 'D') { t[h][i] = DOOR; c[h][i] = ch.charCodeAt(0) - 65; channels = Math.max(channels, c[h][i] + 1); }
+          else throw new Error('未知字符 ' + ch + ' @ ' + def.id);
+        }
+      }
+      if (start[h] < 0) throw new Error('缺起点: ' + def.id);
+      if (exit[h] < 0) throw new Error('缺出口: ' + def.id);
+    }
+    if (nd > 30) throw new Error('会变的格子太多: ' + def.id);
+    const nw = wo[0].length + wo[1].length;
+    return { id: def.id, W, H, t, c, d, nd, wd, words, wo, wp0, nw, rule: nw > 0, start, exit, channels, def };
+  }
+
+  const initial = L => { const s = { p: [L.start[0], L.start[1]], f: [BLOB, BLOB], m: 0 }; if (L.nw) s.w = [L.wp0[0].slice(), L.wp0[1].slice()]; return s; };
+  const clone = s => { const r = { p: [s.p[0], s.p[1]], f: [s.f[0], s.f[1]], m: s.m | 0 }; if (s.w) r.w = [s.w[0].slice(), s.w[1].slice()]; return r; };
+  const sameW = (a, b) => !a.w || (a.w[0].every((v, k) => v === b.w[0][k]) && a.w[1].every((v, k) => v === b.w[1][k]));
+  const same = (a, b) => a.p[0] === b.p[0] && a.p[1] === b.p[1] && a.f[0] === b.f[0] && a.f[1] === b.f[1] && (a.m | 0) === (b.m | 0) && sameW(a, b);
+  // 这半边现在有哪些规则（词块的位置变了才重算）。返回 { has(名词, 性质), list: [[名词, 性质, 用到的词块号...]] }
+  function rules(L, s, h) {
+    if (!L.rule) return null;
+    const key = h + ':' + s.w[h].join(','), cache = L._rc || (L._rc = new Map());
+    if (cache.has(key)) return cache.get(key);
+    const W = L.W, H = L.H, at = new Int16Array(W * H).fill(-1); s.w[h].forEach((i, k) => { at[i] = k; });
+    const set = new Set(), list = [], word = k => L.wo[h][k];
+    const dirs = [[h === 0 ? 1 : -1, 0], [0, -1]];   /* 横着：真身往右读，倒影往左读；竖着：从远往近读 */
+    for (let i = 0; i < W * H; i++) { const k0 = at[i]; if (k0 < 0 || !NOUNS.includes(word(k0))) continue; const x = i % W, y = (i / W) | 0;
+      for (const [dx, dy] of dirs) { const x1 = x + dx, y1 = y + dy, x2 = x + 2 * dx, y2 = y + 2 * dy;
+        if (x2 < 0 || x2 >= W || y2 < 0 || y2 >= H) continue; const k1 = at[y1 * W + x1], k2 = at[y2 * W + x2];
+        if (k1 < 0 || k2 < 0 || word(k1) !== 'IS') continue; let pr = word(k2); if (pr === 'EXIT') pr = 'WIN'; if (!PROPS.includes(pr)) continue;
+        set.add(word(k0) + ' ' + pr); list.push([word(k0), pr, k0, k1, k2]); } }
+    const r = { has: (n, p) => set.has(n + ' ' + p), list, at }; cache.set(key, r); return r;
+  }
+  // 这一格现在是什么：塌了的地砖是墨池，碎了的样本是空地
+  const gone = (L, m, h, i) => { const b = L.d[h][i]; return b > 0 && ((m >> (b - 1)) & 1) === 1; };
+  const tileAt = (L, m, h, i) => { const k = L.t[h][i]; return gone(L, m, h, i) ? (k === CRACK ? PIT : FLOOR) : k; };
+  // 这一格算不算终点：出口一直算；有词块的关里 X IS WIN 让 X 那种格子也算
+  const NOUN_OF = { [WALL]: 'WALL', [PIT]: 'INK', [DOOR]: 'DOOR', [EXIT]: 'EXIT' };
+  function winCell(L, s, h, i) { if (i === L.exit[h]) return true; const R = rules(L, s, h); if (!R) return false; const n = NOUN_OF[tileAt(L, s.m | 0, h, i)]; return !!n && R.has(n, 'WIN'); }
+  const isWin = (L, s) => L.rule ? winCell(L, s, 0, s.p[0]) && winCell(L, s, 1, s.p[1]) : s.p[0] === L.exit[0] && s.p[1] === L.exit[1];
+
+  // CFG 只给设计工具用：birdPress = 鸟也压得动压板（验证“鸟太轻”是不是必需的）。游戏里永远是 false。
+  const CFG = { birdPress: false };
+  function openMask(L, s) {
+    let m = 0;
+    for (let h = 0; h < 2; h++) {
+      const i = s.p[h];
+      if (L.t[h][i] === PLATE && (s.f[h] !== BIRD || CFG.birdPress)) m |= 1 << L.c[h][i];
+    }
+    return m;
+  }
+  // 有没有哪只站在关着的门里（门在它头顶关上了）
+  function occl(L, s) { const o = openMask(L, s); for (let h = 0; h < 2; h++) { const i = s.p[h]; if (L.t[h][i] === DOOR && !((o >> L.c[h][i]) & 1)) return true; } return false; }
+
+  // R：这半边的规则（有词块的关才有）；occ：哪些格子上有词块（词块对主角来说是挡路的，推它另算）
+  function passable(L, h, x, y, f, open, m, R, occ) {
+    if (x < 0 || x >= L.W || y < 0 || y >= L.H) return false;
+    const i = y * L.W + x;
+    if (occ && occ[i] >= 0) return false;
+    switch (tileAt(L, m | 0, h, i)) {
+      case WALL: return R ? !R.has('WALL', 'STOP') : false;
+      case SAMPLE: case VOID: case TYPE: return false;
+      case PIT: return R && R.has('INK', 'STOP') ? false : R && R.has('INK', 'OPEN') ? true : f === BIRD;
+      case GAP: return f === BALL;
+      case DOOR: return R && R.has('DOOR', 'OPEN') ? true : R && R.has('DOOR', 'STOP') ? false : ((open >> L.c[h][i]) & 1) === 1;
+      case EXIT: return !(R && R.has('EXIT', 'STOP'));
+      default: return true;
+    }
+  }
+  // 词块能不能被推进这一格：地板、出口、压板、打滑的、没塌的裂纹都行；不挡路的墙也行；墨池要 INK IS OPEN；门、样本、矮洞不行
+  function wordFits(L, h, x, y, m, R, occ) {
+    if (x < 0 || x >= L.W || y < 0 || y >= L.H) return false;
+    const i = y * L.W + x; if (occ[i] >= 0) return false;
+    switch (tileAt(L, m | 0, h, i)) {
+      case FLOOR: case EXIT: case PLATE: case SLICK: case CRACK: return true;
+      case WALL: return !R.has('WALL', 'STOP');
+      case PIT: return R.has('INK', 'OPEN');
+      default: return false;
+    }
+  }
+
+  const fitsTile = (tile, f) => tile === PIT ? f === BIRD : tile === GAP ? f === BALL : true;
+
+  // 身边能学的东西：先看镜面方向（贴镜时就是镜子对面的另一个自己），再看远侧、左、右。
+  // 这只读这一格的铅字，读出什么（真身正着读，倒影反着读，反着走的形态再反一次）
+  const readAt = (L, s, h, j) => { const w = L.words[h][L.wd[h][j]].w; return (h === 1) !== (s.f[h] === REV) ? flip(w) : w; };
+  function sampleNear(L, s, h) {
+    const W = L.W, H = L.H, i = s.p[h], x = i % W, y = (i / W) | 0, c = L.c[h], m = s.m | 0;
+    if (y === 0 && s.p[1 - h] === i && s.f[1 - h] !== s.f[h]) return { f: s.f[1 - h], via: 'twin', dx: 0, dy: -1 };
+    const look = (j, dx, dy) => {
+      const k = tileAt(L, m, h, j);
+      if (k === SAMPLE) return { f: c[j], via: 'sample', dx, dy, cell: j };
+      if (k === TYPE) { const word = readAt(L, s, h, j); if (word in WORDS) return { f: WORDS[word], via: 'type', dx, dy, cell: j, word }; }
+      return null;
+    };
+    return (y > 0 && look(i - W, 0, -1)) || (y + 1 < H && look(i + W, 0, 1)) || (x > 0 && look(i - 1, -1, 0)) || (x + 1 < W && look(i + 1, 1, 0)) || null;
+  }
+
+  // 执行一个指令。返回 { s: 新状态, ev: [上半场事件, 下半场事件], changed }
+  function step(L, s0, a) {
+    const s = clone(s0), ev = [null, null], m0 = s0.m | 0;
+    if (a === 'M') {
+      for (let h = 0; h < 2; h++) {
+        const near = sampleNear(L, s0, h), cur = s0.f[h];
+        if (!near) { ev[h] = { k: 'none' }; continue; }
+        const nf = near.f !== cur ? near.f : BLOB;
+        if (nf === cur) { ev[h] = { k: 'none', near }; continue; }
+        if (!fitsTile(tileAt(L, m0, h, s0.p[h]), nf)) { ev[h] = { k: 'deny', near }; continue; }
+        s.f[h] = nf;
+        ev[h] = { k: 'morph', from: cur, to: nf, near };
+        // 有裂纹的样本：学完（或者靠它变回原形）就碎了，那一格变成空地
+        if (near.via === 'sample' && L.d[h][near.cell]) { s.m |= 1 << (L.d[h][near.cell] - 1); ev[h].used = near.cell; }
+      }
+    } else {
+      const [dx0, dy] = DIRS[a], open = openMask(L, s0), W = L.W;
+      const dxs = [s0.f[0] === REV ? -dx0 : dx0, s0.f[1] === REV ? -dx0 : dx0], dl = h => dy * W + dxs[h];   // 反着走的那只：左右颠倒
+      const n = [0, 0], slam = [false, false], pushed = [null, null];
+      const Rs = [rules(L, s0, 0), rules(L, s0, 1)], occs = Rs.map(R => R ? R.at : null);
+      for (let h = 0; h < 2; h++) {
+        const f = s0.f[h], dx = dxs[h], R = Rs[h], occ = occs[h];
+        let x = s0.p[h] % W, y = (s0.p[h] / W) | 0;
+        if (f === STONE) continue;
+        if (occ && f !== BALL && x + dx >= 0 && x + dx < W && y + dy >= 0 && y + dy < L.H && occ[(y + dy) * W + x + dx] >= 0) {   /* 前面是词块：推一串，最后一块后面能放下才推得动 */
+          const chain = []; let cx = x + dx, cy = y + dy;
+          while (cx >= 0 && cx < W && cy >= 0 && cy < L.H && occ[cy * W + cx] >= 0) { chain.push(occ[cy * W + cx]); cx += dx; cy += dy; }
+          if (wordFits(L, h, cx, cy, m0, R, occ) && passable(L, h, x + dx, y + dy, f, open, m0, R, null)) {
+            pushed[h] = chain.map(k => ({ k, from: s0.w[h][k], to: s0.w[h][k] + dy * W + dx })); chain.forEach(k => { s.w[h][k] += dy * W + dx; }); n[h] = 1; }
+          continue;
+        }
+        if (f === BALL) { while (passable(L, h, x + dx, y + dy, f, open, m0, R, occ)) { x += dx; y += dy; n[h]++; } }
+        else if (passable(L, h, x + dx, y + dy, f, open, m0, R, occ)) {
+          n[h] = 1; x += dx; y += dy;
+          // 打滑的地砖：原形踩上去停不下来，一直滑到不滑的格子或者被挡住。鸟是飞的，不受影响。
+          if (f === BLOB || f === REV) while (L.t[h][y * W + x] === SLICK && passable(L, h, x + dx, y + dy, f, open, m0, R, occ)) { x += dx; y += dy; n[h]++; }
+        }
+      }
+      // 门要这一步之前和之后都开着才能进：压板上的那位这一步走开了，门就当面关上。
+      for (let guard = 0; guard < 4; guard++) {
+        for (let h = 0; h < 2; h++) s.p[h] = s0.p[h] + n[h] * dl(h);
+        const post = openMask(L, s);
+        let cut = false;
+        for (let h = 0; h < 2; h++) {
+          for (let k = 1; k <= n[h]; k++) {
+            const i = s0.p[h] + k * dl(h);
+            if (L.t[h][i] === DOOR && !(Rs[h] && Rs[h].has('DOOR', 'OPEN')) && !((post >> L.c[h][i]) & 1)) { n[h] = k - 1; slam[h] = true; cut = true; break; }
+          }
+        }
+        if (!cut) break;
+      }
+      for (let h = 0; h < 2; h++) {
+        s.p[h] = s0.p[h] + n[h] * dl(h);
+        const dx = dxs[h];
+        ev[h] = s0.f[h] === STONE ? { k: 'stone', dx, dy } : n[h] ? { k: 'move', dx, dy, n: n[h], slam: slam[h] } : { k: 'bump', dx, dy, slam: slam[h] };
+        if (pushed[h]) ev[h].push = pushed[h];
+        // 有裂纹的地砖：踩过、离开以后就塌成墨池。鸟是飞的，踩不塌；球一路滚过去的都塌。
+        if (n[h] && s0.f[h] !== BIRD) for (let k = 0; k < n[h]; k++) {
+          const i = s0.p[h] + k * dl(h);
+          if (L.t[h][i] === CRACK && !gone(L, s.m, h, i)) { s.m |= 1 << (L.d[h][i] - 1); (ev[h].brk || (ev[h].brk = [])).push(i); }
+        }
+      }
+    }
+    return { s, ev, changed: !same(s, s0) };
+  }
+
+  // 广度优先求最短解。opts.noMimic：禁用拟态；opts.noTwin：禁用隔镜交换；opts.ban：不许变成这些形态（设计关卡时验证某个机制是不是必需的）；
+  // opts.limit：最多看这么多个状态，超了就返回 { path: undefined, over: true }（游戏里判断死路时用，免得卡住）。
+  function solve(L, from, opts) {
+    opts = opts || {};
+    const N = L.W * L.H * 8, M = Math.pow(2, L.nd), acts = opts.noMimic ? ACTIONS.slice(0, 4) : ACTIONS, limit = opts.limit || Infinity;
+    const encW = s => { let k = ((s.p[0] * 8 + s.f[0]) * N + (s.p[1] * 8 + s.f[1])) * M + (s.m | 0) + '|';   /* 有词块：同一个词的几块可以互换，按词分组排好再拼 */
+      for (let h = 0; h < 2; h++) { const g = {}; s.w[h].forEach((i, j) => { (g[L.wo[h][j]] || (g[L.wo[h][j]] = [])).push(i); }); for (const w of Object.keys(g).sort()) k += w + g[w].sort((a, b) => a - b).join(',') + ';'; k += '/'; }
+      return k; };
+    const enc = L.nw ? encW : s => ((s.p[0] * 8 + s.f[0]) * N + (s.p[1] * 8 + s.f[1])) * M + (s.m | 0);
+    const s0 = from || initial(L);
+    const prev = new Map(); prev.set(enc(s0), null);
+    let q = [s0], states = 1;
+    if (isWin(L, s0)) return { path: '', states };
+    while (q.length) {
+      const nq = [];
+      for (const s of q) {
+        const ks = enc(s);
+        for (const a of acts) {
+          const r = step(L, s, a);
+          if (!r.changed) continue;
+          if (a === 'M' && (opts.noTwin || opts.ban) && r.ev.some(e => e.k === 'morph' && ((opts.noTwin && e.near.via === 'twin') || (opts.ban && opts.ban.includes(e.to))))) continue;
+          if (opts.noOccl && occl(L, r.s)) continue;   // 不许门在谁头顶上关（验证这条规则是不是必需的）
+          const k = enc(r.s);
+          if (prev.has(k)) continue;
+          prev.set(k, [ks, a]); states++;
+          if (isWin(L, r.s)) {
+            let path = '', kk = k;
+            while (prev.get(kk)) { const [pk, pa] = prev.get(kk); path = pa + path; kk = pk; }
+            return { path, states };
+          }
+          if (states > limit) return { path: undefined, states, over: true };
+          nq.push(r.s);
+        }
+      }
+      q = nq;
+    }
+    return { path: null, states };
+  }
+
+  return { BLOB, STONE, BALL, BIRD, REV, FLOOR, WALL, PIT, GAP, PLATE, DOOR, EXIT, SAMPLE, VOID, SLICK, CRACK, TYPE, WORDS, NOUNS, PROPS, DIRS, ACTIONS,
+    CFG, occl, parse, initial, clone, same, isWin, winCell, rules, openMask, passable, sampleNear, readAt, flip, tileAt, gone, step, solve };
+})();
+
+// 关卡。每个半场按屏幕上的样子写：top 最后一行、bot 第一行贴着镜面。
+// . 地板  # 墙  P 起点  E 出口  s 石头样本  o 球样本  v 鸟样本  r 反着走的样本  a/b 压板  A/B 门
+// = 矮洞（只有球能过）  ~ 墨池（只有鸟能过）  x 有裂纹的地砖（离开就塌）  大写 S O V R 有裂纹的样本（学一次就碎）
+// word：墙上的铅字拼的词，和这一关的主题有关；字数尽量等于上下两边墙的并集数。
+// v0.18：用户同意精简。按试玩报告撤下太像的 11 关（stoneR、swapR2、doorR、slideR、ferry2、cr2、crackBallR、revE、revBirdR、twins、swapBack，收在 spare-levels.js），加了2 关新点子：shut（门在头顶关上也没事，lock 和 v2 要用）、notYet（会碎的样本先别打碎）。
+// v0.17：七个子代理按章节盲玩了一遍（tools/playcli.js 文字版，不给解法）。按他们的反馈调了章内顺序（卡得最久、跳得太快的往后挪），并把每关“走不到的格子”填成墙（tools/deadzone.js），解法和最少步数都没变。
+// v0.16：用户说方向对，“可以考虑多做一些，曲线要顺，并且机制要透，互相结合的要深”。每一章改成“走道引入关 → 房间关由浅到深”，后面的章节把前面的机制带回来；新加 22 关房间（tools/find.js 的 r、x、fin 开头配方搜出来，逐关读懂解法再挑），撤下 pair（门只是当墙用）和 fin2（终局换成房间版 finA，同一个点子更完整）。
+// v0.15：用户说现在都是一本道、学过的机制之后就不再出现。v0.14 去掉的那几个点子改成三行的小房间（有两条以上的路）重新放回来，而且放到后面的章节里，让石头、交换、鸟、裂纹在后面再出现：again、ferry2、copy2、hot、oneway、lock、pair。
+// v0.14：去掉解法和别的关一模一样的 6 关（p2、xs 的翻版 on2、v2 的前半 ferry、copy 的翻版 v3、b2t 的翻版 bite、x3），收在 spare-levels.js。
+// v0.13 的结构（参照 Baba Is You：每关从一个窍门倒推，每样东西先有最简单的引入关，再有一关反直觉的用法，再往深里挖；
+// 参照沉星之序：后面有几关是两三样东西的交汇）。每关上面的注释是这一关的窍门。
+const LEVELS = [
+  // —— 一、镜子和石头 ——
+  // 1 怎么算赢：两只各自走到自己的菱形上
+  { id: 'w1', word: '', top: ['P..E'], bot: ['P..E'] },
+  // 2 镜子：按“上”两只都离开镜面；倒影那边一堵墙把两只错开一列
+  { id: 'm2b', word: 'MIRROR', top: ['...E', 'P...'], bot: ['P#..', '..E.'] },
+  // 3 第一次拟态：变成石头 = 留在原地等对面
+  { id: 'p1', word: 'ROCK', top: ['PE..', '#s##'], bot: ['####', 'P..E'] },
+  // 4 暂停（三行的房间）：上面那条路被墙隔开，真身绕到石头边上变成石头，倒影多爬一格，再变回来一起往上
+  { id: 'again', word: 'WAITHERE', top: ['.....', 'P###E', '.##s.'], bot: ['.P.##', '.####', 'E####'] },
+  // 5 房间里的镜子：上下相反，真身要往下绕墙、倒影要往上绕墙，同一套按键错开着绕过去
+  { id: 'mirror2', word: 'WAY', top: ['P#...', '.#...', '..E..'], bot: ['.#...', '.#...', 'EP...'] },
+  // —— 二、隔镜交换 ——
+  // 6 要钉住的是倒影，样本却在真身这边：学了再隔镜交过去
+  { id: 'xs', word: 'TRADE', top: ['#s###', 'P...E'], bot: ['PE...', '#####'] },
+  // 7 交换（房间）：两只绕到同一列正对，倒影学了石头隔镜交给真身，真身钉在出口上，倒影再绕回去
+  { id: 'swapR', word: 'SWAP', top: ['..P..', '..##.', '..#E.'], bot: ['##s..', '####P', '###E.'] },
+  // —— 三、压板和门 ——
+  // 8 石头压着压板，倒影过门；再按一次拟态变回来，一起走完（v0.14 起兼教“变回来”）
+  { id: 's2', word: 'PRESS', top: ['#s###', 'Pa..E'], bot: ['P.A.E', '#####'] },
+  // 9 门在头顶关上也没事：真身先到出口，再躲进门里（右边是墙，按右不动），倒影离开压板、门关上，倒影走到位以后真身再出来。lock 和 v2 的最少步数都要用到这一条（v0.18 新）
+  { id: 'shut', word: 'CLOSE', top: ['A##..', 'E.P..', '....#'], bot: ['.#...', '.....', 'a.PE#'] },
+  // 10 同一个房间，倒影那边也多了块石头：一按两边都变石头。要先让门当面关上，把两只错开
+  { id: 's4', word: 'SLAM', top: ['#s###', 'Pa..E'], bot: ['P.A.E', '#s###'] },
+  // 11 跷跷板：中间那一下拟态，一边变回来、一边变成石头
+  { id: 's3b', word: 'TURNS', top: ['#s###', 'PaB.E'], bot: ['PA.bE', '###s#'] },
+  // 12 房间里的跷跷板：倒影先变石头；中间那一下真身变石头、倒影变回来；最后真身再变回来
+  { id: 'seesawR', word: 'SEESAWED', top: ['#sa..', '##E#.', '...P#'], bot: ['.#...', 'PA.#E', '.s###'] },
+  // —— 四、球 ——
+  // 13 球一滚到底，能钻矮洞：真身卡在矮洞前等，倒影走到位再变球
+  { id: 'b2t', word: 'MARBLE', top: ['#o####', 'P.=..E'], bot: ['P...E.', '######'] },
+  // 14 球也压得动压板，但只停在墙前；球滚走的那一下门当面关上，把倒影关在出口上
+  { id: 'heavy', word: 'WEIGHT', top: ['E.P=.a', '##o###'], bot: ['######', 'P...AE'] },
+  // 15 复印：卡在矮洞里的球变不回原形，隔镜交换时自己不变、对面学会，两只都是球
+  { id: 'copy', word: 'COPYCAT', top: ['#o####', 'EP.=##'], bot: ['E=P...', '######'] },
+  // 16 交换礼物：一下拟态两边各学一样，正好学反了，隔镜一换就对
+  { id: 'gift', word: 'GIFTS', top: ['#o####', 'Pa...E'], bot: ['P.A=.E', '#s####'] },
+  // 17 倒影学了球，滚到真身对面交过去；真身的球在房间里绕着滚到出口
+  { id: 'ballSwR', word: 'PASSED', top: ['...=E', '.###.', 'P.##.'], bot: ['oEP##', '.=###', '..###'] },
+  // —— 五、鸟 ——
+  // 18 鸟飞过墨池
+  { id: 'v1', word: 'WINGS', top: ['#v###', 'P.~.E'], bot: ['P...E', '#####'] },
+  // 19 鸟（房间）：真身绕到鸟边上变成鸟，从墨池上面过去
+  { id: 'birdE', word: 'OVERWATER', top: ['.#P.#', '~...v', '.E###'], bot: ['##P.#', '###.E', '####.'] },
+  // 20 鸟太轻，压不动压板：要先落地，最省的是把鸟交给对面
+  { id: 'v2', word: 'LANDED', top: ['#v#v##', 'P.~a~E'], bot: ['P...AE', '######'] },
+  // 21 先让门当面关上把倒影留在出口，真身再变成鸟飞过墨池
+  { id: 'birdSlamR', word: 'SHUTOUT', top: ['v~..E', '.a#..', '#P.~.'], bot: ['~#.AE', '...P#', '.####'] },
+  // 22 带着走 + 复印：倒影学了鸟飞过墨池，正对真身时自己悬在墨池上，一交换两只都是鸟
+  { id: 'copy2', word: 'DOUBLE', top: ['#...~', '~~~E.', '.P.##'], bot: ['#.~#v', '~~E..', '.~P##'] },
+  // —— 六、有裂纹的地砖 ——
+  // 23 断桥：桥塌了回不去，反而把自己钉在出口上
+  { id: 'cr1', word: '', top: ['PxxE'], bot: ['E..P'] },
+  // 24 球停不下来：先滚过去把裂纹压塌，塌出来的墨池就是挡板
+  { id: 'stop', word: 'BACKSTOPS', top: ['######', 'P=Ex##'], bot: ['PEx###', '##o###'] },
+  // 25 鸟踩不塌：先变鸟飞过去拿球，桥还在，再滚回来钻洞
+  { id: 'cr3', word: 'FEATHER', top: ['E=Pxx.o', '##v####'], bot: ['#######', '..P.E..'] },
+  // 26 真身站在压板上让倒影过门；倒影踩塌身后的地砖，之后按右它就不跟着走了
+  { id: 'crackDoorR', word: 'BRIDGEOUT', top: ['a####', '..#.E', '#P..x'], bot: ['P##.#', 'A.x..', '.E...'] },
+  // —— 七、会碎的样本 ——
+  // 27 墙里的样本碎了，留下一个坑：躲进去，左右走的时候就不会被带着走
+  { id: 'niche', word: 'NICHE', top: ['#V###', 'P.E..'], bot: ['P...E', '#####'] },
+  // 28 会碎的样本（房间）：学一次就没了，倒影吃了球滚过矮洞
+  { id: 'onceE', word: 'SINGLESHOT', top: ['##...', '##E.P', '####.'], bot: ['##.O#', '##.=E', '..P#.'] },
+  // 29 先别打碎：开局就挨着会碎的球，一按拟态就是死路；先上去绕一圈摆好位置，从上面学球、滚到镜面正对倒影，交出去，倒影的球钻洞回家（v0.18 新）
+  { id: 'notYet', word: 'PATIENCE', top: ['##...', '##..E', '#.PO#'], bot: ['.E#P.', '...#=', '#....'] },
+  // 30 烫手山芋（三行的房间）：真身在自己的出口上吃掉石头，等倒影绕过来正对时交出去，倒影被钉在出口上
+  { id: 'hot', word: 'HANDOVER', top: ['.P#.E', '..#S#', '#...#'], bot: ['..#E.', '..#.#', '#..P#'] },
+  // 31 用掉的好处：倒影吃掉石头钉在出口，样本没了，真身再按拟态时倒影不会被变回去
+  { id: 'last', word: 'USEDUP', top: ['o#####', '..P=.E'], bot: ['E.P...', '#####S'] },
+  // 32 球只有一个而且会碎：真身吃了它滚进矮洞正对倒影，复印过去，两只都是球
+  { id: 'onceCopyR', word: 'TWICE', top: ['..###', '.#.OE', '..P#='], bot: ['.E#..', '.#...', '..=.P'] },
+  // 33 鸟只有一个而且会碎：倒影吃了交给真身；真身悬在墨池上再交回来，复印，两只都是鸟
+  { id: 'onceBackR', word: 'GIVEBACK', top: ['...P#', '.#~E#', '.~~##'], bot: ['..#P#', '.~V.#', '.#E##'] },
+  // —— 八、反着走 ——
+  // 34 两个出口在两头，一只变成反的，就能背向走
+  { id: 'rv1', word: 'REVERSE', top: ['###r###', 'E..P...'], bot: ['...P..E', '#######'] },
+  // 35 真身变成反的往回走；离开压板那一下门当面关上，把倒影挡在出口上
+  { id: 'revDoorR', word: 'BACKDOOR', top: ['P#r##', '...#E', '##.A.'], bot: ['.P###', '#a.#.', '##.E.'] },
+  // 36 按左往右走：倒影是球，按哪边就往哪边滚；真身变成反的，才能往右走而不把球带走
+  { id: 'rb', word: 'BACKWARD', top: ['#or###', '#..PE#'], bot: ['E..=P#', '######'] },
+  // 37 裂纹回来了：倒影变成反的，踩塌退路把自己卡在上面一格；真身往下走时它不动，最后一起相向走进出口
+  { id: 'oneway', word: 'ONEWAYOUT', top: ['###.#', '##P..', '###.E'], bot: ['r.P##', '#...x', '###E.'] },
+  // 38 先退后进：变成反的以后先往远处退三步，回来的三步正好是倒影要走的
+  { id: 'rv3', word: 'RETREAT', top: ['##r####', '#..E.P#'], bot: ['P..E###', '#######'] },
+  // —— 九、交汇 ——
+  // 39 躲两次：倒影吃了鸟躲进坑里让真身先走，交出鸟以后再躲一次
+  { id: 'pocket', word: 'POCKETED', top: ['######', '.P..~E'], bot: ['##EP.#', '##V###'] },
+  // 40 裂纹、压板、石头：真身踩塌退路钉在压板上开门，倒影进门后自己变石头等着，真身离开、门关上也不怕
+  { id: 'lock', word: 'LOCKSTEPS', top: ['#P..#', '##xa#', '###.E'], bot: ['#..##', '#EA.P', '#.s..'] },
+  // 41 同一下各学一样（真身球、倒影鸟）；倒影飞到墨池上正对真身时复印，两只都是鸟
+  { id: 'xBirdBall', word: 'FLOCKS', top: ['..=..o', '.E~#P#', '.#..##'], bot: ['~..E..', '.#P...', '#.~.v.'] },
+  // 42 同一下真身学反、倒影吃掉会碎的石头；隔镜一换，真身成了石头、倒影成了反的；真身再学一次反
+  { id: 'xRevOnce', word: 'TURNOVER', top: ['##E###', '#...##', '.P#.r#'], bot: ['..S..#', 'E.#.#.', '..#P..'] },
+  // —— 终局 ——
+  // 43 终局：唯一的球（会碎）和“反”在镜子两边转一圈：真身吃球交给倒影，自己学反；倒影滚到另一头，再把球换回来；真身滚回出口
+  { id: 'finA', word: 'MIMICS', top: ['..OE..', '.##.r.', '..#..P'], bot: ['.E=P=.', '.#....', '..##.#'] },
+];
+
+const PARS = {"w1":3,"m2b":4,"p1":4,"again":12,"mirror2":9,"xs":6,"swapR":11,"s2":7,"shut":8,"s4":10,"s3b":10,"seesawR":14,"b2t":5,"heavy":7,"copy":4,"gift":6,"ballSwR":14,"v1":5,"birdE":10,"v2":9,"birdSlamR":13,"copy2":14,"cr1":6,"stop":8,"cr3":6,"crackDoorR":13,"niche":7,"onceE":10,"notYet":13,"hot":10,"last":10,"onceCopyR":12,"onceBackR":14,"rv1":4,"revDoorR":12,"rb":10,"oneway":11,"rv3":12,"pocket":12,"lock":10,"xBirdBall":14,"xRevOnce":14,"finA":22};
+// 双生拟态 · 画法（孔版印刷）。米色纸上只有黑、朱红、钴蓝三色：上半场是红色的原稿，沿镜面一折一压，下半场印出蓝色的那一面。
+// 本地坐标：y 从镜面往外增大，所以下半场的一切都是上半场上下翻过去的样子（墙上的字也是）。
+// 主角的画法集中在 critter() 里，是照用户给的设计图用代码重画的；以后要换成位图素材，只改这一个函数。
+const RISO = (() => {
+  'use strict';
+  const E = Engine, TAU = Math.PI * 2, INK = '#171412', PAPER = '#F4EAD6', RED = '#F2603A', BLUE = '#2D44D8', OVER = '#4B2A7A';
+  const ink = h => h ? BLUE : RED, lerp = (a, b, t) => a + (b - a) * t, cl = (v, a, b) => v < a ? a : v > b ? b : v, out3 = t => 1 - Math.pow(1 - t, 3);
+  function rng(seed) { let s = (seed * 2654435761) >>> 0 || 1; return () => { s ^= s << 13; s >>>= 0; s ^= s >>> 17; s ^= s << 5; s >>>= 0; return s / 4294967296; }; }
+  const cellSeed = (h, x, y, k) => h * 7919 + x * 131 + y * 17 + (k || 0) * 977 + 5;
+  function rr(ctx, x, y, w, h, r) { ctx.beginPath(); if (ctx.roundRect) ctx.roundRect(x, y, w, h, r); else { ctx.moveTo(x + r, y); ctx.arcTo(x + w, y, x + w, y + h, r); ctx.arcTo(x + w, y + h, x, y + h, r); ctx.arcTo(x, y + h, x, y, r); ctx.arcTo(x, y, x + w, y, r); ctx.closePath(); } }
+  function poly(ctx, pts, k) {   // 棱角略微磨圆的多边形
+    const n = pts.length; ctx.beginPath();
+    for (let i = 0; i < n; i++) { const p = pts[(i + n - 1) % n], q = pts[i], r = pts[(i + 1) % n];
+      const ax = lerp(q[0], p[0], k), ay = lerp(q[1], p[1], k), bx = lerp(q[0], r[0], k), by = lerp(q[1], r[1], k);
+      if (i === 0) ctx.moveTo(ax, ay); else ctx.lineTo(ax, ay); ctx.quadraticCurveTo(q[0], q[1], bx, by); }
+    ctx.closePath();
+  }
+  function dry(ctx, x0, y0, x1, y1, u, seed, col, n, len) {   // 干刷：一排朝右上的短笔触
+    const r = rng(seed); ctx.strokeStyle = col; ctx.lineCap = 'round';
+    for (let i = 0; i < n; i++) { const x = x0 + r() * (x1 - x0), y = y0 + r() * (y1 - y0), l = (len || 8) * u * (0.4 + r()); ctx.globalAlpha = 0.35 + r() * 0.5; ctx.lineWidth = (0.6 + r() * 1.1) * u; ctx.beginPath(); ctx.moveTo(x, y); ctx.lineTo(x + l, y + l * 0.35); ctx.stroke(); }
+    ctx.globalAlpha = 1;
+  }
+  function diamond(ctx, x, y, s) { ctx.beginPath(); ctx.moveTo(x, y + 0.062 * s); ctx.lineTo(x + 0.04 * s, y); ctx.lineTo(x, y - 0.062 * s); ctx.lineTo(x - 0.04 * s, y); ctx.closePath(); }
+  const fillPoly = (ctx, pts, col) => { ctx.beginPath(); pts.forEach((p, i) => i ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])); ctx.closePath(); ctx.fillStyle = col; ctx.fill(); };
+
+  // ---------- 主角 ----------
+  // 照用户给的设计图（01）画的：一团软软的东西，左边鼓起一个头、右边拖着一截，底下三个小圆脚；一大一小两只眼睛朝右看，一点笑。
+  // 拟态成方块（右上角削掉一块的圆角方）或球，眼睛和嘴都留着，颜色始终是自己的。身体是一整块平涂加几道飞白，没有暗面。
+  // 单位坐标：y 向上，原点在脚下正中。
+  const DROP = [-0.069, 0.568, 0.07, 0.568, 0.15, 0.44, 0.25, 0.385, 0.33, 0.34, 0.452, 0.31, 0.452, 0.185,   /* 头 → 鞍 → 右边那一截 */
+    0.452, 0.07, 0.4, 0, 0.318, 0, 0.22, 0, 0.175, 0.062, 0.136, 0.062, 0.097, 0.062, 0.07, 0, -0.027, 0,              /* 右脚，缺口，中间的脚 */
+    -0.12, 0, -0.148, 0.062, -0.186, 0.062, -0.224, 0.062, -0.26, 0, -0.35, 0,                                         /* 缺口，左脚 */
+    -0.42, 0, -0.452, 0.06, -0.452, 0.151, -0.452, 0.36, -0.3, 0.568, -0.069, 0.568];
+  const PATH = {
+    drop(ctx, wf) {   /* wf：把每个控制点挪一下的函数（蠕动时用），不给就是原样 */
+      let p = DROP; if (wf) { p = []; for (let i = 0; i < DROP.length; i += 2) { const q = wf(DROP[i], DROP[i + 1]); p.push(q[0], q[1]); } }
+      ctx.beginPath(); ctx.moveTo(p[0], p[1]); for (let i = 2; i < p.length; i += 6) ctx.bezierCurveTo(p[i], p[i + 1], p[i + 2], p[i + 3], p[i + 4], p[i + 5]); ctx.closePath();
+    },
+    block(ctx) { ctx.beginPath(); ctx.moveTo(0, 0.638); ctx.arcTo(0.181, 0.638, 0.336, 0.496, 0.03); ctx.arcTo(0.336, 0.496, 0.336, 0, 0.03); ctx.arcTo(0.336, 0, 0, 0, 0.1); ctx.arcTo(-0.336, 0, -0.336, 0.638, 0.1); ctx.arcTo(-0.336, 0.638, 0, 0.638, 0.1); ctx.closePath(); },
+    ball(ctx) { ctx.beginPath(); ctx.arc(0, 0.34, 0.34, 0, TAU); },
+    bird(ctx) { ctx.beginPath(); ctx.ellipse(0.02, 0.36, 0.31, 0.225, 0, 0, TAU); },
+  };
+  // 鸟多出来的两样：尾巴，和绕着肩膀扇的翅膀（a 是翅膀抬起的角度）
+  function birdTail(ctx) { ctx.beginPath(); ctx.moveTo(-0.2, 0.44); ctx.lineTo(-0.5, 0.54); ctx.lineTo(-0.43, 0.38); ctx.lineTo(-0.5, 0.25); ctx.lineTo(-0.2, 0.29); ctx.closePath(); }
+  function birdWing(ctx, a) { ctx.save(); ctx.translate(-0.02, 0.5); ctx.rotate(a || 0); ctx.beginPath(); ctx.moveTo(0.1, -0.04); ctx.bezierCurveTo(0.02, 0.16, -0.24, 0.34, -0.38, 0.3); ctx.bezierCurveTo(-0.3, 0.16, -0.2, 0.02, -0.08, -0.08); ctx.closePath(); ctx.restore(); }
+  // face：大眼睛的圆心；sh：脚下那道影子的半宽；box：身体的范围（撒飞白用）
+  const META = {
+    drop: { face: [-0.067, 0.324], sh: 0.45, box: [-0.45, 0.02, 0.45, 0.56] },
+    block: { face: [-0.052, 0.343], sh: 0.34, box: [-0.33, 0.02, 0.33, 0.63] },
+    ball: { face: [-0.032, 0.348], sh: 0.29, box: [-0.33, 0.02, 0.33, 0.67] },
+    bird: { face: [-0.035, 0.395], sh: 0.24, box: [-0.28, 0.15, 0.32, 0.58], hover: 0.14 },   // hover：平时离地多高
+  };
+  // 蠕动时身体怎么变形。g：{ d 往哪边走(±1), ext 比平时长出多少, flat 压低几成, arch 背上拱起几成, at 拱在身体的哪一段(0 尾 ~ 1 头), lf、lr 前脚和后脚抬多高 }
+  // 拉长的时候前半截伸得多、后半截伸得少，像先探出去一只脚。
+  const sm = t => { t = cl(t, 0, 1); return t * t * (3 - 2 * t); };
+  function crawlWarp(g) {
+    if (g.tall != null) return (x, y) => { const t = cl(y / 0.568, 0, 1); return [x * (1 - g.thin * sm(t * 1.6)), y + g.tall * 0.568 * Math.pow(t, 1.5)]; };   /* 竖着走：脚不变，往上越来越细长（tall 高出几成，thin 上面收窄几成） */
+    return (x, y) => {
+      const s = cl((g.d * x + 0.452) / 0.904, 0, 1), t = (s - g.at) / 0.34, up = g.lf * sm((s - 0.45) / 0.4) + g.lr * sm((0.55 - s) / 0.4);
+      return [x + g.d * g.ext / 2 * (2 * Math.pow(s, 1.5) - 1), y * (1 - g.flat + g.arch * Math.exp(-t * t)) + up * (1 - y / 0.6)];
+    };
+  }
+  const SHAPE = f => f === E.STONE ? 'block' : f === E.BALL ? 'ball' : f === E.BIRD ? 'bird' : f === E.REV ? 'rev' : 'drop';
+  META.rev = META.drop;   /* 反着走的形态：还是那一团，只是左右翻过来、只印一圈边（反白） */
+  const SIZE = 0.95;   // 主角和样本在格子里画多大
+  const TOPH = { drop: 0.52, block: 0.6, ball: 0.64, bird: 0.7, rev: 0.52 };   // 各形态头顶的高度（格），样本盖下来时落在这里
+  // 两只眼睛：[圆心相对大眼睛的偏移, 眼白的半径, 眼珠平时的偏移, 眼珠的半径]
+  const EYES = [[0, 0, 0.079, 0.114, 0.047, -0.008, 0.03, 0.047], [0.157, -0.038, 0.054, 0.072, 0.029, -0.002, 0.022, 0.035]];
+  // o（都可省）：z 离地；sq [横,竖] 压扁拉长；rot 滚动的角度；wob 左右晃的幅度；lean 上半身往后拖的幅度；crawl 蠕动的变形（见 crawlWarp，原形和反着走的形态用）；
+  // look 往哪看 [x,y]（约 ±0.025）；shut 挤眼（> <）；blink 眨眼；flap 翅膀抬起的角度，hk 离地的程度 0~1（只有鸟用）。
+  // 压扁只作用在身体上，眼睛和嘴保持原样。
+  function critter(ctx, c, shape, h, o) {
+    o = o || {}; let hollow = false;
+    if (shape === 'rev') {   /* 整只左右翻过来画，所以往哪边歪、往哪边看、往哪边爬都跟着反一下 */
+      ctx.scale(-1, 1); shape = 'drop'; hollow = true;
+      o = Object.assign({}, o, { lean: -(o.lean || 0), look: o.look ? [-o.look[0], o.look[1]] : null, crawl: o.crawl && o.crawl.d != null ? Object.assign({}, o.crawl, { d: -o.crawl.d }) : o.crawl });
+    }
+    const M0 = META[shape], z = (o.z || 0) + (M0.hover || 0) * (o.hk == null ? 1 : o.hk), w = o.wob || 0, sq = o.sq || [1, 1], qx = sq[0] * (1 + 0.25 * w), qy = sq[1] * (1 - 0.25 * w), press = cl((1 - sq[1]) / 0.66, 0, 1);
+    const u = 1 / c, M = META[shape], col = ink(h), shut = o.shut || press > 0.45; ctx.lineJoin = ctx.lineCap = 'round';
+    const wf = shape === 'drop' && o.crawl ? crawlWarp(o.crawl) : null, x0 = wf ? wf(-0.452, 0)[0] : -0.452, x1 = wf ? wf(0.452, 0)[0] : 0.452, kx = (x1 - x0) / 0.904;
+    ctx.fillStyle = INK; ctx.beginPath(); ctx.ellipse(0.01 + (x0 + x1) / 2 * qx, 0, M.sh * kx * qx * (1 - Math.min(0.5, z)), 0.01, 0, 0, TAU); ctx.fill();
+    if (z) ctx.translate(0, z); if (o.lean) ctx.transform(1, 0, -0.35 * o.lean, 1, 0, 0); ctx.scale(qx, qy); if (o.rot) { ctx.translate(0, 0.34); ctx.rotate(o.rot); ctx.translate(0, -0.34); }
+    if (shape === 'bird') { ctx.fillStyle = col; birdTail(ctx); ctx.fill(); birdWing(ctx, o.flap); ctx.fill(); }
+    ctx.save(); PATH[shape](ctx, wf); ctx.fillStyle = hollow ? PAPER : col; ctx.fill(); ctx.clip();
+    if (hollow) { ctx.strokeStyle = col; ctx.lineWidth = 0.15; ctx.stroke(); }   /* 反白：纸色的身体，只留一圈自己颜色的边（描在轮廓里面，所以大小不变） */
+    if (wf) { ctx.translate((x0 + x1) / 2, 0); ctx.scale(kx, wf(0, 0.5)[1] / 0.5); } dry(ctx, M.box[0] + (hollow ? 0.1 : 0), M.box[1] + (hollow ? 0.08 : 0), M.box[2] - (hollow ? 0.1 : 0), M.box[3] - (hollow ? 0.1 : 0), u, 13 + h, hollow ? col : PAPER, hollow ? 6 : 16, 8); ctx.restore();
+    if (shape === 'bird') { ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(0.31, 0.43); ctx.lineTo(0.47, 0.365); ctx.lineTo(0.31, 0.3); ctx.closePath(); ctx.fill(); }   // 喙
+    const fa = wf ? wf(M.face[0], M.face[1]) : M.face;
+    ctx.save(); ctx.translate(fa[0], fa[1]); ctx.scale(1 / qx, 1 / qy); if (o.lean && !o.rot) ctx.transform(1, 0, 0.35 * o.lean, 1, 0, 0); ctx.strokeStyle = INK;   // 脸跟着身体走，但不跟着压扁、不跟着歪
+    EYES.forEach(([ex, ey, rx, ry, px, py, prx, pry], i) => {
+      const k = rx / 0.079, side = i ? 1 : -1;
+      if (shut) { ctx.lineWidth = 0.03; ctx.beginPath(); ctx.moveTo(ex + side * 0.05 * k, ey + 0.045 * k); ctx.lineTo(ex - side * 0.04 * k, ey); ctx.lineTo(ex + side * 0.05 * k, ey - 0.045 * k); ctx.stroke(); return; }
+      if (o.blink) { ctx.lineWidth = 0.03; ctx.beginPath(); ctx.moveTo(ex - rx * 0.8, ey); ctx.lineTo(ex + rx * 0.8, ey); ctx.stroke(); return; }
+      if (o.look) { px = cl(o.look[0] / 0.025, -1, 1) * 0.045 * k; py = cl(o.look[1] / 0.025, -1, 1) * 0.062 * k; }
+      ctx.save(); ctx.beginPath(); ctx.ellipse(ex, ey, rx, ry, 0, 0, TAU); ctx.fillStyle = PAPER; ctx.fill(); ctx.clip();
+      ctx.beginPath(); ctx.ellipse(ex + px, ey + py, prx, pry, 0, 0, TAU); ctx.fillStyle = INK; ctx.fill(); ctx.restore();
+      if (hollow) { ctx.beginPath(); ctx.ellipse(ex, ey, rx, ry, 0, 0, TAU); ctx.strokeStyle = col; ctx.lineWidth = 0.024; ctx.stroke(); ctx.strokeStyle = INK; } });   /* 反白的身体上眼白看不见，给它描一圈 */
+    ctx.lineWidth = 0.022; ctx.beginPath();
+    if (shape === 'bird') { /* 鸟有喙，不画嘴 */ } else if (shut) { ctx.moveTo(0.06, -0.142); ctx.lineTo(0.108, -0.142); } else { ctx.moveTo(0.049, -0.128); ctx.quadraticCurveTo(0.082, -0.172, 0.115, -0.128); }
+    ctx.stroke(); ctx.restore();
+  }
+
+  // ---------- 棋盘 ----------
+  // V：{ ctx, VW, VH, DPR, c 格子边长, bx 棋盘左边, my 镜面高度, gap 镜面到棋盘的距离, L 关卡, word 墙上的词 }
+  const half = (ctx, V, h) => ctx.setTransform(V.DPR, 0, 0, h === 0 ? -V.DPR : V.DPR, V.bx * V.DPR, (V.my + (h === 0 ? -V.gap : V.gap)) * V.DPR);
+  const screen = (ctx, V) => ctx.setTransform(V.DPR, 0, 0, V.DPR, 0, 0);
+  const scr = (V, h, x, y) => [V.bx + x * V.c, V.my + (h === 0 ? -1 : 1) * (V.gap + y * V.c)];
+
+  // 墙上的字：每关一个和主题有关的词，按阅读顺序排在墙上。上下两边镜像位置上是同一个字（按两边墙的并集排）。
+  function glyphs(V) {
+    const L = V.L; if (L._gw === V.word) return L._gl;
+    const W = L.W, word = V.word == null ? 'MIMIC' : V.word, m = {}; let n = 0; if (!word) { L._gw = V.word; return (L._gl = m); }   /* 没有词的关，墙上不刻字 */
+    for (let y = L.H - 1; y >= 0; y--) for (let x = 0; x < W; x++) { const i = y * W + x; if (L.t[0][i] === E.WALL || L.t[1][i] === E.WALL) { if (n < word.length) m[i] = word[n]; n++; } }   /* 词只刻一遍：墙比字多时，多出来的墙不刻字（v0.17 填了死区以后墙变多了） */
+    L._gw = V.word; return (L._gl = m);
+  }
+
+  // 纸、镜面和四周的装饰。T、B：棋盘上方和下方空着多少，装饰只在放得下的时候画
+  function backdrop(ctx, V, T, B) {
+    const { VW, VH, my } = V; ctx.fillStyle = PAPER; ctx.fillRect(0, 0, VW, VH);
+    if (T >= 205 && VW >= 340) {   // 右边一扇蓝色的拱窗，左边一只红色的飞轮
+      const y0 = T - 48;
+      ctx.strokeStyle = BLUE; ctx.lineWidth = 3; ctx.lineCap = 'butt'; ctx.beginPath(); ctx.arc(VW - 70, y0, 92, Math.PI, TAU * 0.97); for (const dx of [-60, -20, 20]) { ctx.moveTo(VW - 70 + dx, y0 - 88); ctx.lineTo(VW - 70 + dx, y0); } ctx.moveTo(VW - 160, y0 - 46); ctx.lineTo(VW, y0 - 46); ctx.stroke();
+      ctx.save(); ctx.translate(-14, y0); ctx.fillStyle = RED; ctx.beginPath(); ctx.arc(0, 0, 52, 0, TAU); ctx.fill(); ctx.fillStyle = PAPER; ctx.beginPath(); ctx.arc(0, 0, 40, 0, TAU); ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = 6; ctx.beginPath(); for (let i = 0; i < 6; i++) { ctx.moveTo(0, 0); ctx.lineTo(Math.cos(i * TAU / 6 + 0.3) * 44, Math.sin(i * TAU / 6 + 0.3) * 44); } ctx.stroke(); ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(0, 0, 9, 0, TAU); ctx.fill(); ctx.restore();
+    }
+    if (T >= 84) {   // 顶上吊着一盏灯
+      ctx.fillStyle = INK; ctx.fillRect(VW / 2 - 1.5, 0, 3, 35); ctx.beginPath(); ctx.moveTo(VW / 2 - 34, 62); ctx.quadraticCurveTo(VW / 2, 18, VW / 2 + 34, 62); ctx.closePath(); ctx.fill();
+      ctx.fillStyle = RED; ctx.beginPath(); ctx.ellipse(VW / 2, 62.5, 31, 5, 0, 0, TAU); ctx.fill();
+    }
+    if (B >= 64) {   // 底下一笔蓝色
+      ctx.fillStyle = BLUE; ctx.beginPath(); ctx.moveTo(0, VH); ctx.lineTo(0, VH - 34);
+      for (let x = 0; x < VW; x += 390) { ctx.bezierCurveTo(x + 70, VH - 70, x + 130, VH - 8, x + 210, VH - 40); ctx.bezierCurveTo(x + 270, VH - 64, x + 330, VH - 22, x + 390, VH - 34); }
+      ctx.lineTo(VW, VH); ctx.closePath(); ctx.fill(); ctx.save(); ctx.clip(); dry(ctx, 0, VH - 60, VW, VH, 1, 41, PAPER, Math.round(VW / 8.5), 26); ctx.restore();
+    }
+    // 镜面：一道粗黑线，上面一条红的、下面一条蓝的细线
+    ctx.fillStyle = RED; ctx.fillRect(0, my - 8, VW, 2); ctx.fillStyle = BLUE; ctx.fillRect(0, my + 6, VW, 2); ctx.fillStyle = INK; ctx.fillRect(0, my - 3.5, VW, 7);
+  }
+  function slab(ctx, V, h) {   // 版台：一整块黑，后面露出一条错开的色边
+    const { c } = V, W = V.L.W, H = V.L.H, pad = c * 0.1, far = c * 0.2, d = c * 0.075;
+    rr(ctx, -pad + d, -pad - d, W * c + 2 * pad, H * c + 2 * pad + far, 6); ctx.fillStyle = ink(h); ctx.fill();
+    rr(ctx, -pad, -pad, W * c + 2 * pad, H * c + 2 * pad + far, 6); ctx.fillStyle = INK; ctx.fill();
+    ctx.save(); ctx.clip(); dry(ctx, W * c * 0.5, -pad, W * c + pad, H * c + pad + far, c / 64, 50 + h, PAPER, 20, 16); ctx.restore();
+  }
+  function tile(ctx, V, h, x, y, k) {   // 地砖：纸色，隔一块带网点；出口是一颗大菱形
+    const { c } = V, g = c * 0.03, sp = c * 0.094;
+    ctx.save(); ctx.translate(x * c, y * c);
+    rr(ctx, g, g, c - 2 * g, c - 2 * g, 3); ctx.fillStyle = PAPER; ctx.fill();
+    if (k === E.SLICK) {   // 打滑的地砖：纸上几道斜的色条，像还没干的墨
+      ctx.save(); ctx.clip(); ctx.strokeStyle = ink(h); ctx.lineWidth = c * 0.065; ctx.lineCap = 'butt'; ctx.beginPath(); for (let d = -0.55; d < 1; d += 0.26) { ctx.moveTo(d * c, c); ctx.lineTo((d + 0.6) * c, 0); } ctx.stroke(); ctx.restore();
+    } else if ((x + y) & 1) { ctx.fillStyle = ink(h); ctx.globalAlpha = 0.5; ctx.beginPath(); let row = 0; for (let yy = c * 0.14; yy < c * 0.9; yy += sp, row++) for (let xx = c * 0.14 + (row % 2) * sp / 2; xx < c * 0.9; xx += sp) { ctx.moveTo(xx + c * 0.015, yy); ctx.arc(xx, yy, c * 0.015, 0, TAU); } ctx.fill(); ctx.globalAlpha = 1; }
+    if (k === E.CRACK) {   /* 有裂纹的地砖：踩过、离开以后就塌成墨池 */
+      ctx.strokeStyle = INK; ctx.lineWidth = c * 0.035; ctx.lineJoin = 'miter'; ctx.lineCap = 'butt'; ctx.beginPath();
+      const P = [[0.1, 0.34], [0.3, 0.42], [0.42, 0.3], [0.56, 0.52], [0.74, 0.44], [0.92, 0.6]]; P.forEach((q, i) => i ? ctx.lineTo(q[0] * c, q[1] * c) : ctx.moveTo(q[0] * c, q[1] * c));
+      ctx.moveTo(0.42 * c, 0.3 * c); ctx.lineTo(0.5 * c, 0.1 * c); ctx.moveTo(0.56 * c, 0.52 * c); ctx.lineTo(0.46 * c, 0.74 * c); ctx.lineTo(0.56 * c, 0.9 * c); ctx.stroke();
+      ctx.fillStyle = INK; ctx.beginPath(); ctx.moveTo(0.92 * c, 0.6 * c); ctx.lineTo(c - g, 0.52 * c); ctx.lineTo(c - g, 0.74 * c); ctx.closePath(); ctx.fill();
+    }
+    if (k === E.EXIT) {
+      ctx.translate(c / 2, c / 2); ctx.scale(c, c); ctx.save(); ctx.translate(0.022, -0.018); diamond(ctx, 0, 0, 6.2); ctx.fillStyle = ink(h); ctx.fill(); ctx.restore();
+      diamond(ctx, 0, 0, 3.3); ctx.fillStyle = PAPER; ctx.fill(); ctx.beginPath(); ctx.arc(0, 0, 0.035, 0, TAU); ctx.fillStyle = INK; ctx.fill();
+    }
+    ctx.restore();
+  }
+  function pit(ctx, V, h, x, y) {   // 墨池：没有地砖，一池子色墨，上面几排小波纹；只有鸟飞得过去
+    const { c } = V, g = c * 0.03;
+    ctx.save(); ctx.translate(x * c, y * c); rr(ctx, g, g, c - 2 * g, c - 2 * g, 3); ctx.fillStyle = ink(h); ctx.fill(); ctx.clip();
+    ctx.strokeStyle = INK; ctx.lineWidth = c * 0.04; ctx.lineCap = 'round'; ctx.beginPath();
+    [0.26, 0.52, 0.78].forEach((yy, r) => { for (let i = -1; i < 4; i++) { const x0 = (i * 0.36 + (r % 2) * 0.18 + 0.06) * c; ctx.moveTo(x0, yy * c); ctx.quadraticCurveTo(x0 + c * 0.1, (yy + 0.09) * c, x0 + c * 0.2, yy * c); } });
+    ctx.stroke(); dry(ctx, 0, 0, c, c, c / 64, 31 + x * 7 + y, PAPER, 5, 8); ctx.restore();
+  }
+  function plate(ctx, V, h, x, y, down) {   // 压板是套准标记；踩住时十字收起来，只剩藏在主角身后的一个小色点
+    const { c } = V; ctx.save(); ctx.translate(x * c, y * c); ctx.fillStyle = ink(h); ctx.beginPath();
+    if (down) { ctx.arc(c / 2, c * 0.42, c * 0.13, 0, TAU); ctx.fill(); }
+    else { ctx.arc(c / 2 + c * 0.023, c / 2 - c * 0.019, c * 0.15, 0, TAU); ctx.fill(); ctx.strokeStyle = INK; ctx.lineWidth = c * 0.045; ctx.lineCap = 'butt'; ctx.beginPath(); ctx.arc(c / 2, c / 2, c * 0.26, 0, TAU); ctx.moveTo(c * 0.12, c / 2); ctx.lineTo(c * 0.88, c / 2); ctx.moveTo(c / 2, c * 0.12); ctx.lineTo(c / 2, c * 0.88); ctx.stroke(); }
+    ctx.restore();
+  }
+  function docked(ctx, V, h, x, y) { const { c } = V, g = c * 0.085; ctx.strokeStyle = ink(h); ctx.lineWidth = c * 0.09; ctx.lineJoin = 'round'; rr(ctx, x * c + g, y * c + g, c - 2 * g, c - 2 * g, 3); ctx.stroke(); }   // 站在自己的出口上：这一格亮起一圈色框
+  function doorDots(ctx, V, x, y) { const { c } = V; ctx.fillStyle = INK; for (const q of [0.2, 0.4, 0.6, 0.8]) { ctx.beginPath(); ctx.arc((x + q) * c, (y + 0.5) * c, c * 0.04, 0, TAU); ctx.fill(); } }   // 门开着：地上留一排点
+  function wall(ctx, V, h, x, y) {   // 一枚铅字
+    const { c } = V, hh = c * 0.2, k = c / 64;
+    ctx.save(); ctx.translate(x * c, y * c);
+    rr(ctx, 2, 2, c - 4, c - 4 + hh * 0.4, 4); ctx.fillStyle = ink(h); ctx.fill(); ctx.save(); ctx.clip(); dry(ctx, 0, 0, c, hh, k, 3 + x, INK, 8, 10); ctx.restore();
+    rr(ctx, 2, 2 + hh, c - 4, c - 4, 4); ctx.fillStyle = INK; ctx.fill();
+    ctx.save(); ctx.clip(); dry(ctx, c * 0.4, hh, c, c + hh, k, cellSeed(h, x, y, 12), PAPER, 9, 12); ctx.restore();
+    ctx.translate(c / 2 + 1.5 * k, c / 2 + hh - k); ctx.scale(1, -1); ctx.fillStyle = ink(h); ctx.font = '700 ' + Math.round(c * 0.72) + 'px Georgia,"Noto Serif","DejaVu Serif","Times New Roman",serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(glyphs(V)[y * V.L.W + x] || '', 0, c * 0.04);
+    ctx.restore();
+  }
+  // 活字（v0.8）：能读的字。和墙上刻的字反过来——色底、纸色的字、黑色的底座，像一枚从字盘里拣出来的铅字。
+  // 和墙一样在本地坐标里画，所以上面是正的，下面是上下翻过去的（倒影就是这么读的：反着读）。up：抬起来多少（能读的时候一跳一跳）
+  function sort(ctx, V, h, x, y, ch, up) {
+    const { c } = V, k = c / 64, lift = c * (0.13 + 0.07 * (up || 0));
+    ctx.save(); ctx.translate(x * c, y * c);
+    rr(ctx, 3, 3, c - 6, c - 6, 5); ctx.fillStyle = INK; ctx.fill();   /* 底座 */
+    rr(ctx, 3, 3 + lift, c - 6, c - 6 - lift * 0.4, 5); ctx.fillStyle = ink(h); ctx.fill();
+    ctx.save(); ctx.clip(); dry(ctx, 0, lift, c, c, k, cellSeed(h, x, y, 31), PAPER, 7, 10); ctx.restore();
+    ctx.strokeStyle = INK; ctx.lineWidth = 2.5 * k; rr(ctx, 3, 3 + lift, c - 6, c - 6 - lift * 0.4, 5); ctx.stroke();
+    ctx.translate(c / 2, c / 2 + lift * 0.8); ctx.scale(1, -1); ctx.fillStyle = PAPER; ctx.strokeStyle = INK; ctx.lineWidth = 3 * k; ctx.lineJoin = 'round';
+    ctx.font = '800 ' + Math.round(c * 0.62) + 'px Georgia,"Noto Serif","DejaVu Serif","Times New Roman",serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.strokeText(ch, 0, c * 0.03); ctx.fillText(ch, 0, c * 0.03);
+    ctx.restore();
+  }
+  // 词块（v0.9）：能推的活字，一块一个词。名词是色底纸字，IS 是纸底黑字，性质是黑底色字；拼成句子的词块抬起来，散着的压低一点、颜色淡一些。
+  // 上半场是正的；下半场整块转半圈画——把手机倒过来看，倒影读到的顺序就是反的。
+  function wordBlock(ctx, V, h, x, y, w, on) {
+    const { c } = V, k = c / 64, lift = c * (on ? 0.12 : 0.05), kind = E.NOUNS.includes(w) ? 0 : w === 'IS' ? 1 : 2;
+    const face = kind === 0 ? ink(h) : kind === 1 ? PAPER : INK, txt = kind === 0 ? PAPER : kind === 1 ? INK : ink(h);
+    ctx.save(); ctx.translate(x * c, y * c); if (!on) ctx.globalAlpha = 0.72;
+    rr(ctx, 4, 4, c - 8, c - 8, 6); ctx.fillStyle = INK; ctx.fill();
+    rr(ctx, 4, 4 + lift, c - 8, c - 8 - lift * 0.5, 6); ctx.fillStyle = face; ctx.fill();
+    ctx.save(); ctx.clip(); dry(ctx, 0, lift, c, c, k, cellSeed(h, x | 0, y | 0, 41), kind === 2 ? PAPER : kind === 1 ? INK : PAPER, 5, 8); ctx.restore();
+    ctx.strokeStyle = INK; ctx.lineWidth = 2.5 * k; rr(ctx, 4, 4 + lift, c - 8, c - 8 - lift * 0.5, 6); ctx.stroke();
+    ctx.translate(c / 2, c / 2 + lift * 0.75); ctx.scale(h === 0 ? 1 : -1, -1);
+    const fs = Math.round(c * (w.length <= 2 ? 0.42 : w.length === 3 ? 0.33 : 0.27));
+    ctx.fillStyle = txt; ctx.font = '800 ' + fs + 'px ' + 'ui-rounded,"Arial Rounded MT Bold","Nunito","Helvetica Neue",Arial,sans-serif'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
+    ctx.fillText(w, 0, c * 0.02); ctx.restore();
+  }
+  // 规则让墙不挡路时：只剩一圈虚线的空铅字
+  function ghostWall(ctx, V, h, x, y) {
+    const { c } = V, k = c / 64; ctx.save(); ctx.translate(x * c, y * c); ctx.setLineDash([5 * k, 4 * k]); ctx.strokeStyle = INK; ctx.lineWidth = 2.5 * k; ctx.globalAlpha = 0.55;
+    rr(ctx, 6, 6, c - 12, c - 12, 5); ctx.stroke(); ctx.restore();
+  }
+  // 墨池上的规则：OPEN 是铺了几块纸板，谁都能走；STOP 是一圈粗黑框，鸟也过不去
+  function pitRule(ctx, V, h, x, y, open, stop) {
+    const { c } = V; ctx.save(); ctx.translate(x * c, y * c);
+    if (open) { ctx.fillStyle = PAPER; for (const q of [0.12, 0.42, 0.72]) { rr(ctx, c * 0.08, c * q, c * 0.84, c * 0.18, 3); ctx.fill(); } ctx.strokeStyle = INK; ctx.lineWidth = c * 0.03; for (const q of [0.12, 0.42, 0.72]) { rr(ctx, c * 0.08, c * q, c * 0.84, c * 0.18, 3); ctx.stroke(); } }
+    if (stop) { ctx.strokeStyle = INK; ctx.lineWidth = c * 0.1; rr(ctx, c * 0.08, c * 0.08, c * 0.84, c * 0.84, 4); ctx.stroke(); }
+    ctx.restore();
+  }
+  // X IS WIN：那种格子上也画一颗出口的菱形（空心）
+  function winMark(ctx, V, h, x, y) {
+    const { c } = V; ctx.save(); ctx.translate((x + 0.5) * c, (y + 0.5) * c); ctx.strokeStyle = ink(h); ctx.lineWidth = c * 0.07; ctx.lineJoin = 'miter';
+    ctx.beginPath(); ctx.moveTo(0, -c * 0.3); ctx.lineTo(c * 0.18, 0); ctx.lineTo(0, c * 0.3); ctx.lineTo(-c * 0.18, 0); ctx.closePath(); ctx.stroke(); ctx.restore();
+  }
+  // 样本是“版”：轮廓和主角拟态后的一模一样，黑底只带一块色（方块是削掉的那个角，球是一弯月牙，鸟是翅膀和喙）。
+  // o：z 离地，sq 压扁（盖印时它会离开自己的格子）
+  function sample(ctx, V, h, x, y, form, o) {
+    const { c } = V, u = 1 / c, shape = SHAPE(form); o = o || {};
+    ctx.save(); ctx.translate((x + 0.5) * c, (y + 0.07) * c); ctx.scale(c * SIZE, c * SIZE);
+    ctx.fillStyle = INK; ctx.beginPath(); ctx.ellipse(0.01, 0, META[shape].sh * (1 - Math.min(0.5, o.z || 0)), 0.01, 0, 0, TAU); ctx.fill();
+    if (o.z) ctx.translate(0, o.z / SIZE); if (o.sq) ctx.scale(o.sq[0], o.sq[1]);
+    if (shape === 'rev') {   /* 反着走的样本：主角自己的轮廓翻过来，只有一圈黑边，头上一块色 */
+      ctx.scale(-1, 1); PATH.drop(ctx); ctx.fillStyle = PAPER; ctx.fill(); ctx.save(); ctx.clip();
+      ctx.fillStyle = ink(h); ctx.beginPath(); ctx.arc(-0.3, 0.58, 0.27, 0, TAU); ctx.fill();
+      ctx.strokeStyle = INK; ctx.lineWidth = 0.15; PATH.drop(ctx); ctx.stroke();
+      if (o.once) crack(ctx, INK); ctx.restore(); ctx.restore(); return;
+    }
+    ctx.fillStyle = INK; if (shape === 'bird') { birdTail(ctx); ctx.fill(); }
+    PATH[shape](ctx); ctx.fill(); ctx.save(); ctx.clip(); ctx.fillStyle = ink(h);
+    if (shape === 'bird') dry(ctx, -0.25, 0.18, 0.3, 0.5, u, 25, PAPER, 8, 8);
+    else if (shape === 'block') { ctx.beginPath(); ctx.moveTo(0.02, 0.7); ctx.lineTo(0.4, 0.352); ctx.lineTo(0.4, 0.7); ctx.closePath(); ctx.fill(); dry(ctx, -0.3, 0.08, 0.1, 0.5, u, 21, PAPER, 9, 9); }
+    else { ctx.beginPath(); ctx.arc(-0.23, 0.55, 0.3, 0, TAU); ctx.fill(); dry(ctx, -0.1, 0.08, 0.3, 0.4, u, 23, PAPER, 8, 8); ctx.fillStyle = PAPER; ctx.beginPath(); ctx.arc(-0.14, 0.5, 0.04, 0, TAU); ctx.fill(); }
+    if (o.once) crack(ctx, PAPER);
+    ctx.restore(); if (shape === 'bird') { ctx.fillStyle = ink(h); birdWing(ctx, 0); ctx.fill(); ctx.beginPath(); ctx.moveTo(0.31, 0.43); ctx.lineTo(0.47, 0.365); ctx.lineTo(0.31, 0.3); ctx.closePath(); ctx.fill(); }
+    ctx.restore();
+  }
+  // 裂纹：有裂纹的东西只能用一次。样本上是纸色的一道（从头裂到脚，带一条岔），地砖上是黑的。单位坐标，画在样本的轮廓里。
+  function crack(ctx, col) {
+    ctx.strokeStyle = col; ctx.lineWidth = 0.034; ctx.lineJoin = 'miter'; ctx.lineCap = 'butt'; ctx.beginPath();
+    ctx.moveTo(0.06, 0.72); ctx.lineTo(-0.04, 0.5); ctx.lineTo(0.07, 0.4); ctx.lineTo(-0.05, 0.22); ctx.lineTo(0.05, 0.1); ctx.lineTo(0, -0.02);
+    ctx.moveTo(0.07, 0.4); ctx.lineTo(0.2, 0.33); ctx.lineTo(0.24, 0.2); ctx.moveTo(-0.05, 0.22); ctx.lineTo(-0.2, 0.17); ctx.stroke();
+  }
+  function door(ctx, V, h, x, y, up) {   // 门：一排黑桩，戴着色帽；开门时缩进地里
+    if (!(up > 0.02)) return; const { c } = V;
+    ctx.save(); ctx.translate(x * c, y * c + c * 0.06); ctx.scale(1, up); ctx.translate(0, -c * 0.06);
+    ctx.fillStyle = INK; ctx.fillRect(c * 0.04, c * 0.32, c * 0.92, c * 0.09);
+    for (const q of [0.14, 0.38, 0.62, 0.86]) { ctx.fillStyle = INK; rr(ctx, c * (q - 0.07), c * 0.06, c * 0.14, c * 0.78, 2); ctx.fill(); ctx.fillStyle = ink(h); ctx.beginPath(); ctx.arc(c * (q + 0.02), c * 0.845, c * 0.1, 0, TAU); ctx.fill(); }
+    ctx.restore();
+  }
+  function gap(ctx, V, h, x, y) {   // 矮洞：黑色的矮拱，一块色的拱心石；球从拱后面滚过去
+    const { c } = V;
+    ctx.save(); ctx.translate(x * c, y * c);
+    const arch = () => { ctx.beginPath(); ctx.moveTo(c * 0.03, c * 0.04); ctx.lineTo(c * 0.03, c * 1.04); ctx.lineTo(c * 0.97, c * 1.04); ctx.lineTo(c * 0.97, c * 0.04); ctx.lineTo(c * 0.75, c * 0.04); ctx.lineTo(c * 0.75, c * 0.42); ctx.arc(c * 0.5, c * 0.42, c * 0.25, 0, Math.PI); ctx.lineTo(c * 0.25, c * 0.04); ctx.closePath(); };
+    arch(); ctx.fillStyle = INK; ctx.fill(); ctx.save(); ctx.clip(); dry(ctx, c * 0.3, c * 0.5, c, c * 1.04, c / 64, 27, PAPER, 9, 11); ctx.restore();
+    ctx.fillStyle = ink(h); ctx.beginPath(); ctx.moveTo(c * 0.42, c * 0.7); ctx.lineTo(c * 0.62, c * 0.7); ctx.lineTo(c * 0.68, c * 0.98); ctx.lineTo(c * 0.36, c * 0.98); ctx.closePath(); ctx.fill();
+    ctx.restore();
+  }
+  function speed(ctx, V, l) {   // 球后面的几道速度线
+    const { c } = V; ctx.save(); ctx.strokeStyle = INK; ctx.lineCap = 'round'; ctx.lineWidth = c * 0.04;
+    for (const [side, len, off] of [[-0.16, 0.3, 0.42], [0.01, 0.44, 0.5], [0.17, 0.26, 0.44]]) {
+      const cx = (l.x + 0.5) * c, cy = (l.y + 0.07 + 0.34 * SIZE) * c, x1 = cx - l.dx * off * c + l.dy * side * c, y1 = cy - l.dy * off * c + (l.dx ? side * c : 0);
+      ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x1 - l.dx * len * l.k * c, y1 - l.dy * len * l.k * c); ctx.stroke(); }
+    ctx.restore();
+  }
+  function splat(ctx, V, h, sp) {   // 盖下去时溅出的墨点
+    const { c } = V, q = out3(sp.u), r = c * 0.055 * (1 - sp.u); ctx.save(); ctx.translate((sp.x + 0.5) * c, (sp.y + 0.1) * c);
+    [[0.04, 1, 0], [0.2, 0.8, 1], [0.34, 0.6, 0], [0.96, 1, 0], [0.8, 0.85, 1], [0.66, 0.6, 0], [0.12, 1.25, 0], [0.88, 1.2, 0]].forEach(([a, d, bl]) => {
+      const R = c * (0.44 + 0.3 * q * d); ctx.fillStyle = bl ? INK : ink(h); ctx.beginPath(); ctx.arc(Math.cos(a * Math.PI) * R, Math.sin(a * Math.PI) * R * 0.75, r * (bl ? 0.8 : 1), 0, TAU); ctx.fill(); });
+    ctx.restore();
+  }
+  function blot(ctx, V, b) {   // 隔镜交换：镜面上的叠印。红在上、蓝在下，叠住的地方是紫色
+    if (b.k <= 0.01) return; const k = V.c / 60, X = V.bx + (b.x + 0.5) * V.c, my = V.my, rx = V.c * (0.2 + 0.5 * b.k), ry = 9.5 * k * b.k;
+    const el = dy => { ctx.beginPath(); ctx.ellipse(X + dy * 0.5, my + dy * k, rx, ry, 0, 0, TAU); };
+    ctx.fillStyle = RED; el(-2.5); ctx.fill(); ctx.fillStyle = BLUE; el(2.5); ctx.fill();
+    ctx.save(); el(-2.5); ctx.clip(); ctx.fillStyle = OVER; el(2.5); ctx.fill(); ctx.restore();
+    for (const [dx, dy, r, col] of [[-1.15, -4, 2.2, RED], [1.2, 4.5, 2.4, BLUE], [1.05, -5, 1.6, RED], [-1.25, 5, 1.7, BLUE]]) { ctx.fillStyle = col; ctx.beginPath(); ctx.arc(X + dx * rx, my + dy * k, r * k * b.k, 0, TAU); ctx.fill(); }
+  }
+  function beam(ctx, V, x, k) {   // 隔镜正对：一条虚线穿过镜面，镜面上一个套准标记
+    const s = V.c / 60, [x0, y0] = scr(V, 0, x + 0.5, 0), [, y1] = scr(V, 1, x + 0.5, 0), my = V.my; k *= s; ctx.lineCap = 'butt';
+    ctx.strokeStyle = PAPER; ctx.lineWidth = 6 * s; ctx.beginPath(); ctx.moveTo(x0, y0 - 3); ctx.lineTo(x0, y1 + 3); ctx.stroke();
+    ctx.strokeStyle = INK; ctx.lineWidth = 2.6 * s; ctx.setLineDash([5 * s, 4 * s]); ctx.beginPath(); ctx.moveTo(x0, y0 - 3); ctx.lineTo(x0, y1 + 3); ctx.stroke(); ctx.setLineDash([]);
+    ctx.fillStyle = PAPER; ctx.beginPath(); ctx.arc(x0, my, 9 * k, 0, TAU); ctx.fill(); ctx.lineWidth = 2.2 * s; ctx.beginPath(); ctx.arc(x0, my, 6 * k, 0, TAU); ctx.moveTo(x0 - 10 * k, my); ctx.lineTo(x0 + 10 * k, my); ctx.moveTo(x0, my - 10 * k); ctx.lineTo(x0, my + 10 * k); ctx.stroke();
+  }
+  function burst(ctx, V, A) {   // 过关：身边散出一圈菱形
+    const tw = A.burst, q = out3(cl(tw / 0.75, 0, 1)), sz = 2.1 * (1 - cl(tw / 0.95, 0, 1)); if (sz <= 0.02) return;
+    A.cre.forEach((cr, h) => { const [X, Y] = scr(V, h, cr.x + 0.5, cr.y + 0.45);
+      for (let i = 0; i < 10; i++) { const a = i / 10 * TAU + 0.3, d = V.c * (0.5 + 0.75 * q) * (i % 2 ? 1 : 0.8); ctx.save(); ctx.translate(X + Math.cos(a) * d, Y + Math.sin(a) * d * 0.8); ctx.scale(V.c * 1.6, V.c * 1.6); diamond(ctx, 0, 0, sz); ctx.fillStyle = i % 2 ? INK : ink(h); ctx.fill(); ctx.restore(); } });
+  }
+  function arrow(ctx, V, x, y, dx, dy, s) {   // 提示：下一步往哪走
+    const c = V.c, a = c * 0.26 * s; ctx.save(); ctx.translate(x + dx * c * 0.66, y + dy * c * 0.66); ctx.rotate(Math.atan2(dy, dx)); ctx.lineCap = ctx.lineJoin = 'round';
+    ctx.beginPath(); ctx.moveTo(-a * 0.7, -a * 0.8); ctx.lineTo(a * 0.5, 0); ctx.lineTo(-a * 0.7, a * 0.8);
+    ctx.lineWidth = Math.max(6, c * 0.2); ctx.strokeStyle = PAPER; ctx.stroke(); ctx.lineWidth = Math.max(3.2, c * 0.11); ctx.strokeStyle = INK; ctx.stroke(); ctx.restore();
+  }
+  // 第一次能拟态时，主角身边冒出一颗和拟态键一模一样的小印（红底、“一团 → 方块”），一下一下地跳：告诉人该按哪颗键。点它也算按
+  function badge(ctx, V, b) {
+    const r = b.r, y = b.y - Math.abs(Math.sin(b.t * 3.5)) * r * 0.35; ctx.lineJoin = ctx.lineCap = 'round';
+    ctx.fillStyle = PAPER; ctx.beginPath(); ctx.arc(b.x - r * 0.04, y + r * 0.04, r * 1.2, 0, TAU); ctx.fill();
+    ctx.fillStyle = INK; ctx.beginPath(); ctx.arc(b.x - r * 0.09, y + r * 0.09, r, 0, TAU); ctx.fill(); ctx.fillStyle = RED; ctx.beginPath(); ctx.arc(b.x, y, r, 0, TAU); ctx.fill();
+    ctx.fillStyle = PAPER; ctx.save(); ctx.translate(b.x - r * 0.4, y + r * 0.26); ctx.scale(r * 0.8, -r * 0.8); PATH.drop(ctx); ctx.fill(); ctx.restore();
+    ctx.save(); ctx.translate(b.x + r * 0.52, y + r * 0.26); ctx.scale(r * 0.62, -r * 0.62); PATH.block(ctx); ctx.fill(); ctx.restore();
+    ctx.strokeStyle = PAPER; ctx.lineWidth = r * 0.1; ctx.beginPath(); ctx.moveTo(b.x + r * 0.08, y - r * 0.12); ctx.lineTo(b.x + r * 0.2, y + r * 0.03); ctx.lineTo(b.x + r * 0.08, y + r * 0.18); ctx.stroke();
+  }
+  // 满版的颗粒：一小块图案平铺，每帧只铺一次
+  let grainPat = null, grainDpr = 0;
+  function grain(ctx, V) {
+    if (!grainPat || grainDpr !== V.DPR) {
+      const n = 256, t = document.createElement('canvas'), g = t.getContext('2d'), r = rng(99); t.width = t.height = Math.round(n * V.DPR); g.scale(V.DPR, V.DPR);
+      g.fillStyle = PAPER; for (let i = 0; i < n * n / 30; i++) { g.globalAlpha = 0.25 + r() * 0.4; const s = 0.5 + r() * 0.7; g.fillRect(r() * n, r() * n, s, s); }
+      g.fillStyle = INK; for (let i = 0; i < n * n / 1500; i++) { g.globalAlpha = 0.2 + r() * 0.25; const s = 0.5 + r() * 0.8; g.fillRect(r() * n, r() * n, s, s); }
+      grainPat = ctx.createPattern(t, 'repeat'); grainDpr = V.DPR;
+    }
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.fillStyle = grainPat; ctx.fillRect(0, 0, ctx.canvas.width, ctx.canvas.height);
+  }
+
+  // 不会变的那一层（纸、装饰、版台、地砖）只在换关和改窗口大小时画一次，存成一张图
+  function ground(V, cv) {
+    cv = cv || document.createElement('canvas'); cv.width = Math.round(V.VW * V.DPR); cv.height = Math.round(V.VH * V.DPR);
+    const ctx = cv.getContext('2d'), L = V.L, W = L.W, H = L.H, ext = V.gap + H * V.c + V.c * 0.3;
+    screen(ctx, V); backdrop(ctx, V, V.my - ext, V.VH - V.my - ext);
+    for (let h = 0; h < 2; h++) {
+      half(ctx, V, h); slab(ctx, V, h);
+      for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) { const k = E.tileAt(L, V.m | 0, h, y * W + x); if (k === E.PIT) pit(ctx, V, h, x, y); else if (k !== E.VOID) tile(ctx, V, h, x, y, k === E.SAMPLE ? E.FLOOR : k); }
+    }
+    return cv;
+  }
+  // 一帧。A：{ ground, cre [两只的姿势], hop / hide / wig / lines（盖印和滚动时用）, doorUp(ch), plateDown(h, i), onExit [两只在不在出口上], blot, beam, splat, burst, arrows, badge }
+  function frame(V, A) {
+    const ctx = V.ctx, L = V.L, W = L.W, H = L.H;
+    ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.drawImage(A.ground, 0, 0);
+    for (let h = 0; h < 2; h++) { half(ctx, V, h);
+      for (let i = 0; i < W * H; i++) { const k = L.t[h][i], x = i % W, y = (i / W) | 0;
+        if (k === E.PLATE) plate(ctx, V, h, x, y, A.plateDown(h, i)); else if (k === E.DOOR && A.doorUp(L.c[h][i], h) < 0.5) doorDots(ctx, V, x, y); else if (k === E.EXIT && A.onExit[h]) docked(ctx, V, h, x, y); } }
+    if (A.R) for (let h = 0; h < 2; h++) { const R = A.R[h]; if (!R) continue; half(ctx, V, h);   /* 规则改了墨池、门、出口的样子 */
+      for (let i = 0; i < W * H; i++) { const k = E.tileAt(L, A.m | 0, h, i), x = i % W, y = (i / W) | 0;
+        if (k === E.PIT && (R.has('INK', 'OPEN') || R.has('INK', 'STOP'))) pitRule(ctx, V, h, x, y, R.has('INK', 'OPEN') && !R.has('INK', 'STOP'), R.has('INK', 'STOP'));
+        if ((k === E.PIT && R.has('INK', 'WIN')) || (k === E.DOOR && R.has('DOOR', 'WIN'))) winMark(ctx, V, h, x, y);
+        if (k === E.EXIT && R.has('EXIT', 'STOP')) pitRule(ctx, V, h, x, y, false, true); } }
+    screen(ctx, V); if (A.blot) blot(ctx, V, A.blot);
+    for (let h = 0; h < 2; h++) {
+      half(ctx, V, h); const cr = A.cre[h], row = Math.round(cr.y);
+      for (let y = H - 1; y >= 0; y--) {   // 立着的东西：从远到近一行一行画
+        for (let x = 0; x < W; x++) { const i = y * W + x, k = L.t[h][i];
+          if (k === E.WALL) { if (A.R && A.R[h] && !A.R[h].has('WALL', 'STOP')) ghostWall(ctx, V, h, x, y); else wall(ctx, V, h, x, y); if (A.R && A.R[h] && A.R[h].has('WALL', 'WIN')) winMark(ctx, V, h, x, y); }
+          else if (k === E.TYPE) { const wi = L.wd[h][i], wo = L.words[h][wi], up = A.wig[h] >= 0 && L.wd[h][A.wig[h]] === wi ? A.wigY : 0; sort(ctx, V, h, x, y, wo.w[wo.cells.indexOf(i)], up); }
+          else if (k === E.SAMPLE && A.hide[h] !== i && !E.gone(L, A.m | 0, h, i)) sample(ctx, V, h, x, y, L.c[h][i], A.wig[h] === i ? { z: 0.07 * A.wigY, sq: [1 - 0.03 * A.wigY, 1 + 0.05 * A.wigY], once: L.d[h][i] > 0 } : { once: L.d[h][i] > 0 });
+          else if (k === E.DOOR) door(ctx, V, h, x, y, A.doorUp(L.c[h][i], h)); }
+        if (A.words && A.words[h]) for (const wb of A.words[h]) if (Math.round(wb.y) === y) wordBlock(ctx, V, h, wb.x, wb.y, wb.w, wb.on);
+        if (row === y) { if (A.lines[h]) speed(ctx, V, A.lines[h]); ctx.save(); ctx.translate((cr.x + 0.5) * V.c, (cr.y + cr.lift) * V.c); ctx.scale(V.c * SIZE, V.c * SIZE); critter(ctx, V.c, cr.shape, h, cr.o); ctx.restore(); }
+        for (let x = 0; x < W; x++) if (L.t[h][y * W + x] === E.GAP) gap(ctx, V, h, x, y);
+      }
+      if (A.hop[h]) sample(ctx, V, h, A.hop[h].x, A.hop[h].y, A.hop[h].f, A.hop[h]);
+      for (const sp of A.splat) if (sp.h === h) splat(ctx, V, h, sp);
+      for (const pf of A.puffs || []) if (pf.h === h) splat(ctx, V, h, { x: pf.x, y: pf.y + 0.3, u: pf.u });   /* 地砖塌了、样本碎了：在那一格溅一下 */
+    }
+    screen(ctx, V);
+    if (A.beam) beam(ctx, V, A.beam.x, A.beam.k);
+    if (A.burst != null) burst(ctx, V, A);
+    if (A.badge) badge(ctx, V, A.badge);
+    if (A.arrows) A.cre.forEach((cr, h) => { if (cr.shape === 'block') return; const [x, y] = scr(V, h, cr.x + 0.5, cr.y + 0.4); arrow(ctx, V, x, y, A.arrows.d[0], (h === 0 ? -1 : 1) * A.arrows.d[1], A.arrows.s); });
+    grain(ctx, V);
+  }
+  // 标题页：两只隔着镜面站着，互相看
+  function title(V, t, still) {
+    const ctx = V.ctx, c = cl(Math.min(V.VW, V.VH) * 0.2, 60, 130), T = { DPR: V.DPR, bx: V.VW / 2 - c / 2, my: V.my, gap: Math.round(c * 0.12) }, text = cl(Math.min(V.VW * 0.13, V.VH * 0.17), 40, 96);
+    screen(ctx, V); backdrop(ctx, V, V.my - c * 1.12 - 34 - text, V.VH - V.my - c * 1.12 - 34 - text);
+    for (let h = 0; h < 2; h++) {
+      half(ctx, T, h); ctx.translate(c / 2, 0); ctx.scale(c * SIZE, c * SIZE);
+      const b = still ? 0 : Math.sin(t * 2.4 + h) * 0.02, bl = !still && ((t + h * 1.3) % 3.7) < 0.12;
+      critter(ctx, c, 'drop', h, { sq: [1 - b, 1 + b], look: [still ? 0.02 : 0.012 + Math.sin(t * 0.7) * 0.016, -0.02], blink: bl });
+    }
+    grain(ctx, V); return c;
+  }
+  return { INK, PAPER, RED, BLUE, SHAPE, TOPH, ground, frame, title };
+})();
+
+// 双生拟态 · 画面、操作、声音
+(() => {
+  'use strict';
+  const E = Engine, { BLOB, STONE, BALL, BIRD, REV } = E;
+  const $ = id => document.getElementById(id);
+  const cv = $('cv'), ctx = cv.getContext('2d');
+  const TAU = Math.PI * 2, clamp = (v, a, b) => v < a ? a : v > b ? b : v, lerp = (a, b, t) => a + (b - a) * t;
+  const easeOut = t => 1 - (1 - t) * (1 - t), easeIO = t => t < .5 ? 2 * t * t : 1 - 2 * (1 - t) * (1 - t);
+  const backOut = t => 1 + 2.2 * Math.pow(t - 1, 3) + 1.2 * Math.pow(t - 1, 2);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;   /* 系统要求减少动效：只关掉装饰性的（呼吸、提示的跳动、过关的欢呼），走路和拟态照常播 */
+
+  // ---------- 存档 ----------
+  const SAVE_KEY = 'twin-mimic-v1';
+  let save = { v: 3, best: {}, cur: 0, mute: false };
+  try { const j = JSON.parse(localStorage.getItem(SAVE_KEY) || 'null'); if (j && typeof j === 'object') save = Object.assign(save, j); if (save.v !== 3) { save.v = 3; save.cur = 0; } /* 关卡顺序变过：从第 1 关开始，按关卡 id 记的成绩保留 */ } catch (e) { /* 没有存档也能玩 */ }
+  const persist = () => { try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); } catch (e) { /* 忽略 */ } };
+  if (save.taught === undefined) save.taught = Object.keys(save.best).some(id => id !== 'w1' && id !== 'm2' && id !== 'm2b');   // taught：按过拟态键、真的变过一次。老玩家算学过
+
+  // ---------- 状态 ----------
+  let li = 0, L = null, S = null, hist = [], moves = '', steps = 0, won = false, dead = false;
+  let mode = 'title';                      // title / play / levels
+  const setMode = m => { mode = m; document.body.dataset.mode = m; };
+  let anim = null, queue = [], lastInput = 0, now = 0;
+  const vis = [{ blinkAt: 2 }, { blinkAt: 3.1 }];
+  let land = [{ t: -9, ball: false }, { t: -9, ball: false }], ground = null, badge = null;   // 上一次落地的时刻；不会变的那层画面
+  let doorVis = [0, 0, 0, 0], links = [null, null], hint = null, winAt = -1;
+  let groundM = 0, puffs = [];   /* 底图是按哪个掩码画的（哪些地砖已经塌了）；正在溅的墨点 */
+  let VW = 0, VH = 0, DPR = 1; const geo = { c: 48, bx: 0, my: 0, gap: 0 };
+
+  function load(i, keepTitle) {
+    li = clamp(i, 0, LEVELS.length - 1); L = E.parse(LEVELS[li]); S = E.initial(L);
+    hist = []; moves = ''; steps = 0; won = false; dead = false; anim = null; queue = []; hint = null; winAt = -1; land = [{ t: -9, ball: false }, { t: -9, ball: false }];
+    $('mimic').classList.remove('hinted'); doorVis = [0, 0, 0, 0]; groundM = 0; puffs = [];
+    save.cur = li; persist(); layout(); afterState(); hud();
+    $('win').classList.remove('show'); lastInput = now;
+    if (!keepTitle && mode !== 'title') setMode('play');
+  }
+
+  // ---------- 排版 ----------
+  function layout() {
+    VW = innerWidth; VH = innerHeight; DPR = Math.min(window.devicePixelRatio || 1, 2.5);
+    cv.width = Math.round(VW * DPR); cv.height = Math.round(VH * DPR);
+    const land = VW > VH * 1.15;
+    const mx = land ? Math.min(180, VW * 0.19) : 12, mt = land ? 16 : 74, mb = land ? 16 : 122;
+    const W = L ? L.W : 6, H = L ? L.H : 3, gapCells = 0.62;
+    const c = Math.floor(Math.min((VW - 2 * mx) / (W + 0.5), (VH - mt - mb) / (2 * H + gapCells + 1.1), 96));
+    geo.c = c; geo.bx = Math.round((VW - W * c) / 2); geo.my = Math.round(mt + (VH - mt - mb) / 2); geo.gap = Math.round(c * gapCells / 2);
+    const st = document.documentElement.style; st.setProperty('--my', geo.my + 'px');
+    // 拟态键跟着棋盘：竖屏在正下方居中；横屏和电脑在棋盘右边，压在镜面那条线上
+    st.setProperty('--kx', (land ? Math.min(VW - 58, geo.bx + W * c + c * 0.1 + 72) : VW / 2) + 'px'); st.setProperty('--ky', (land ? geo.my : VH - 66) + 'px'); document.body.classList.toggle('land', land);
+    if (L) ground = RISO.ground(view(), ground);
+  }
+  addEventListener('resize', layout);
+
+  // ---------- 声音 ----------
+  const AU = (() => {
+    let ac = null, out = null, idx = 7;
+    const SEMI = []; for (let o = 0; o < 3; o++) for (const d of [0, 2, 4, 7, 9]) SEMI.push(o * 12 + d);   // C 宫五声，三个八度
+    const fq = i => 130.81 * Math.pow(2, SEMI[clamp(i, 0, SEMI.length - 1)] / 12);
+    function init() { if (ac) { if (ac.state === 'suspended') ac.resume(); return; } try { ac = new (window.AudioContext || window.webkitAudioContext)(); out = ac.createGain(); out.gain.value = save.mute ? 0 : 0.55; out.connect(ac.destination); } catch (e) { ac = null; } }
+    function tone(f, at, dur, vol, type, f2) {
+      if (!ac) return; const t = ac.currentTime + at, o = ac.createOscillator(), g = ac.createGain();
+      o.type = type || 'triangle'; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + dur);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + 0.008); g.gain.exponentialRampToValueAtTime(0.0008, t + dur);
+      o.connect(g); g.connect(out); o.start(t); o.stop(t + dur + 0.02);
+    }
+    function thud(at, vol, f) {
+      if (!ac) return; const t = ac.currentTime + at, n = Math.floor(ac.sampleRate * 0.09), b = ac.createBuffer(1, n, ac.sampleRate), d = b.getChannelData(0);
+      for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * Math.pow(1 - i / n, 2.5);
+      const s = ac.createBufferSource(), lp = ac.createBiquadFilter(), g = ac.createGain(); s.buffer = b; lp.type = 'lowpass'; lp.frequency.value = f || 500; g.gain.value = vol;
+      s.connect(lp); lp.connect(g); g.connect(out); s.start(t);
+    }
+    // —— 背景音乐（v0.12）：贝多芬第七交响曲第二乐章（小快板），大提琴家 John Michel 的录音（用户提供，来自 Wikimedia Commons，CC 授权，标题页署名），
+    // 处理成 music/jm-allegretto.mp3，和页面放在一起。一直循环，换关不断。（v0.11 用的是按公有领域乐谱合成的版本。）
+    // 用 <audio> 边下边放（整段解码成音频缓冲要占一百多兆内存，手机吃不消），再接进 Web Audio 控制音量（iOS 不让直接改 audio.volume）。
+    const M = (() => {
+      let el = null, gain = null, on = false;
+      // 单文件版（build.js --single）把音乐内嵌成 base64：第一次放的时候才解码成 Blob。双击本地打开时，
+      // 旁边的 music/ 文件对 Web Audio 来说算“跨域”，接进音量控制后会没声音；同一页面生成的 Blob 不算跨域，所以能放。
+      function musicURL() {
+        const b64 = window.__MUSIC_B64;
+        if (!b64) return 'music/jm-allegretto.mp3';
+        try { const bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); window.__MUSIC_B64 = null; return URL.createObjectURL(new Blob([u], { type: 'audio/mpeg' })); }
+        catch (e) { return 'music/jm-allegretto.mp3'; }
+      }
+      function make() {
+        if (el) return;
+        el = new Audio(musicURL()); el.loop = true; el.preload = 'auto';
+        el.addEventListener('error', () => { on = false; });   /* 文件拿不到（比如本地直接打开）就安静地不放 */
+        try { const src = ac.createMediaElementSource(el); gain = ac.createGain(); gain.gain.value = 0.6; src.connect(gain); gain.connect(out); } catch (e) { el.volume = 0.6; }
+      }
+      return {
+        start() { if (on || !ac || save.mute) return; make(); on = true; const p = el.play(); if (p && p.catch) p.catch(() => { on = false; }); },
+        stop() { if (!el) return; on = false; el.pause(); },
+        hide(h) { if (!el) return; if (h) el.pause(); else if (on) { const p = el.play(); if (p && p.catch) p.catch(() => {}); } },
+      };
+    })();
+    document.addEventListener('visibilitychange', () => { if (!ac) return; if (document.hidden) ac.suspend(); else ac.resume(); M.hide(document.hidden); });
+    let NB = null;   /* 一秒的白噪声，各种沙沙声共用 */
+    function hiss(at, dur, vol, type, f0, f1, q) {
+      if (!ac) return; if (!NB) { NB = ac.createBuffer(1, ac.sampleRate, ac.sampleRate); const d = NB.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; }
+      const t = ac.currentTime + at, s = ac.createBufferSource(), fl = ac.createBiquadFilter(), g = ac.createGain();
+      s.buffer = NB; s.loop = true; fl.type = type; fl.Q.value = q || 1; fl.frequency.setValueAtTime(f0, t); fl.frequency.exponentialRampToValueAtTime(Math.max(40, f1), t + dur);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + Math.min(0.012, dur / 3)); g.gain.exponentialRampToValueAtTime(0.0006, t + dur);
+      s.connect(fl); fl.connect(g); g.connect(out); s.start(t, Math.random() * 0.5); s.stop(t + dur + 0.02);
+    }
+    function knock(at, vol, f) {   /* 闷闷的一声：低频正弦往下掉一点 */
+      if (!ac) return; const t = ac.currentTime + at, o = ac.createOscillator(), g = ac.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(f, t); o.frequency.exponentialRampToValueAtTime(f * 0.6, t + 0.12);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + 0.006); g.gain.exponentialRampToValueAtTime(0.0006, t + 0.16);
+      o.connect(g); g.connect(out); o.start(t); o.stop(t + 0.18);
+    }
+    function stamp(at, vol, lo) { knock(at, vol, 110 * lo); hiss(at, 0.06, vol * 0.5, 'lowpass', 900 * lo, 300 * lo, 0.8); hiss(at + 0.01, 0.03, vol * 0.25, 'highpass', 3000, 2500, 0.7); }   // 印章：木柄一压、纸一响
+    function bell(semis, at, vol, len) {   /* 小铃：A4 为 0，只用 A 和 E */
+      if (!ac) return;
+      semis.forEach((n, i) => { const f = 440 * Math.pow(2, n / 12), t = ac.currentTime + at + i * 0.11;
+        [[1, 1], [2.76, 0.25]].forEach(([m, v]) => { const o = ac.createOscillator(), g = ac.createGain(); o.type = 'sine'; o.frequency.value = f * m;
+          g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol * v, t + 0.01); g.gain.exponentialRampToValueAtTime(0.0005, t + len * (m > 1 ? 0.4 : 1)); o.connect(g); g.connect(out); o.start(t); o.stop(t + len + 0.05); }); });
+    }
+    return {
+      init() { init(); if (ac && !save.mute) M.start(); },
+      setMute(m) { if (out) out.gain.value = m ? 0 : 0.55; if (m) M.stop(); else M.start(); },
+      // 音效（v0.12）：背景换成贝多芬（A 小调 / A 大调的管弦乐）以后，原来按 C 宫五声配的电子音和音乐打架，
+      // 所以动作音效都改成几乎不带音高的纸、毡、木头的声响，配什么和弦都不冲突；只有过关的铃声带音高，只用 A 和 E（A 小调和 A 大调共有）。
+      // 倒影的那一声总是晚一点、低一点、轻一点，像镜子里的回声。
+      step(a, ev, f) {
+        if (!ac) return; f = f || [0, 0];
+        ev.forEach((e, h) => {
+          const at = h ? 0.03 : 0, k = h ? 0.7 : 1, lo = h ? 0.72 : 1;   // 倒影：晚 30 毫秒、轻三成、低一些
+          if (e.k === 'move') {
+            if (f[h] === BALL) { hiss(at, 0.1 + 0.06 * e.n, 0.24 * k, 'lowpass', 420 * lo, 260 * lo, 0.7); knock(at + 0.08 + 0.06 * e.n, 0.1 * k, 150 * lo); }   // 滚：一串低低的沙沙声，停下时轻轻一磕
+            else if (f[h] === BIRD) { hiss(at, 0.05, 0.11 * k, 'bandpass', 1700 * lo, 1300 * lo, 1.2); hiss(at + 0.09, 0.05, 0.09 * k, 'bandpass', 1600 * lo, 1200 * lo, 1.2); }   // 飞：两下扑翅
+            else if (e.n > 1) hiss(at, 0.16 + 0.07 * e.n, 0.15 * k, 'bandpass', 1800 * lo, 600 * lo, 0.9);   // 打滑：一道长的擦纸声
+            else { hiss(at, 0.045, 0.15 * k, 'bandpass', 1150 * lo, 900 * lo, 1.4); hiss(at + 0.15, 0.04, 0.11 * k, 'bandpass', 950 * lo, 750 * lo, 1.4); }   // 蠕动：前脚、后脚两下软软的啪嗒
+          }
+          if (e.k === 'bump') knock(at, 0.12 * k, 120 * lo);
+          if (e.k === 'stone') knock(at, 0.1 * k, 90 * lo);
+          if (e.slam) { knock(at + 0.05, 0.2, 140); hiss(at + 0.05, 0.03, 0.12, 'bandpass', 2200, 1800, 4); }   // 门当面关上：木头一声
+        });
+      },
+      morph(ev) {
+        if (!ac) return; let any = false;
+        ev.forEach((e, h) => {
+          if (e.k !== 'morph') return; any = true; const lo = h ? 0.75 : 1, k = h ? 0.75 : 1;
+          if (e.near.via === 'twin') { stamp(0.26 + h * 0.025, 0.2 * k, lo); return; }
+          if (e.to === BLOB) { hiss(h * 0.03, 0.08, 0.06 * k, 'bandpass', 900 * lo, 1400 * lo, 1.5); knock(0.1 + h * 0.03, 0.06 * k, 160 * lo); return; }   // 变回原形：抖一抖，轻轻一弹
+          stamp(0.22 + h * 0.03, 0.22 * k, lo);   // 盖印：样本落下压扁的那一刻，印章“咚”一下
+        });
+        if (ev.some(e => e.k === 'morph' && e.near.via === 'twin')) bell([0, 7], 0.3, 0.035, 2);   // 隔镜交换：叠印那一下，很轻的 A、E 两声
+        if (!any) knock(0, 0.05, 220);
+      },
+      door(open) { hiss(0.04, 0.16, 0.07, 'bandpass', open ? 500 : 900, open ? 900 : 500, 2); knock(open ? 0.18 : 0.16, 0.09, open ? 170 : 130); },   // 木桩升降：一阵摩擦加一声落定
+      undo() { hiss(0, 0.12, 0.035, 'highpass', 600, 2400, 0.8); },   // 倒带似的往上一抽
+      win() { if (!ac) return; bell([0, 7, 12, 19], 0, 0.045, 1); bell([-12, -5, 0], 0.06, 0.028, 1.5); },   // 过关：A、E、A、E 往上的铃声，倒影低一个八度回一声
+      reset() { idx = 7; },
+    };
+  })();
+
+  // ---------- 规则接线 ----------
+  function act(a) {
+    if (mode !== 'play' || won) return;
+    if (anim) { if (queue.length < 2) queue.push(a); return; }
+    lastInput = now; hint = null; $('mimic').classList.remove('hinted');
+    const r = E.step(L, S, a);
+    let dur = 0.14, twin = false;
+    if (a === 'M') {   // 盖印和叠印比走一步慢一点；什么都没变就只是缩一下
+      const morph = r.ev.some(e => e.k === 'morph'); twin = r.ev.some(e => e.k === 'morph' && e.near.via === 'twin');
+      dur = twin ? 0.6 : morph ? 0.54 : 0.2; AU.morph(r.ev); if (!r.changed) nope('mimic');
+    } else {
+      r.ev.forEach((e, h) => { if (e.k === 'move') { e.dur = S.f[h] === BALL ? 0.1 + 0.06 * e.n : S.f[h] === BIRD ? 0.18 : e.n > 1 ? 0.16 + 0.07 * e.n : 0.3; dur = Math.max(dur, e.dur); } });   // 球滚、鸟飞、原形打滑、原形蠕动
+      AU.step(a, r.ev, S.f);
+    }
+    const before = E.openMask(L, S);
+    anim = { t0: now, dur, a, ev: r.ev, from: S, twin };
+    if (!save.taught && r.ev.some(e => e.k === 'morph')) { save.taught = true; persist(); }
+    if (r.changed) { hist.push({ s: S, steps }); S = r.s; steps++; moves += a; const after = E.openMask(L, S); if (after !== before) AU.door(after > before); }
+    hud(); links = [null, null]; $('mimic').classList.remove('ready', 'teach');
+  }
+  function afterState() {
+    // 这一步之后：哪只能拟态、是不是走进了死路
+    const m = E.step(L, S, 'M'); let ready = false;
+    for (let h = 0; h < 2; h++) { links[h] = m.ev[h].k === 'morph' ? m.ev[h].near : null; if (links[h]) ready = true; }
+    $('mimic').classList.toggle('ready', ready && !won); $('mimic').classList.toggle('teach', ready && !won && !save.taught);
+    dead = !won && E.solve(L, S, { limit: 80000 }).path === null;   /* 状态太多算不完时不下结论 */
+    $('undo').classList.toggle('glow', dead);
+  }
+  function undo() {
+    if (mode !== 'play' || anim) return;
+    if (won) { won = false; $('win').classList.remove('show'); }
+    const h = hist.pop(); if (!h) { nope('undo'); return; }
+    S = h.s; steps = h.steps; moves = moves.slice(0, -1); AU.undo(); hint = null; $('mimic').classList.remove('hinted'); afterState(); hud(); lastInput = now;
+  }
+  function restart() { if (mode !== 'play') return; AU.reset(); load(li); }
+  function showHint(auto) {
+    if (mode !== 'play' || won || anim) return;
+    const r = E.solve(L, S, { limit: 400000 });
+    if (r.path === null) { if (!auto) nope('undo'); $('undo').classList.add('glow'); lastInput = now; return; }
+    if (r.path === undefined) { lastInput = now; return; }
+    hint = { a: r.path[0], t0: now }; lastInput = now;
+    if (hint.a === 'M') $('mimic').classList.add('hinted');
+  }
+  function nope(id) { const b = $(id); b.classList.remove('nope'); void b.offsetWidth; b.classList.add('nope'); }
+  function finish() {
+    won = true; winAt = now; AU.win();
+    const id = LEVELS[li].id, par = PARS[id];
+    if (!save.best[id] || steps < save.best[id]) save.best[id] = steps;
+    persist();
+    $('winSteps').firstChild.nodeValue = steps; $('winPar').textContent = '最少 ' + par + ' 步';
+    $('winStar').classList.toggle('on', steps <= par);
+    setTimeout(() => { if (won) $('win').classList.add('show'); }, reduce ? 50 : 650);
+    $('mimic').classList.remove('ready', 'teach'); $('undo').classList.remove('glow');
+  }
+  function next() { if (li + 1 < LEVELS.length) { AU.reset(); load(li + 1); } else openLevels(); }
+
+  // ---------- 界面 ----------
+  function hud() { $('levelNo').textContent = String(li + 1).padStart(2, '0'); $('steps').textContent = steps; }
+  function buildLevels() {
+    const rows = [$('rowsUp'), $('rowsDown')]; rows.forEach(r => r.textContent = '');
+    $('levels').classList.toggle('many', LEVELS.length > 40);   // 关卡多了，选关页的格子缩小一点
+    const cut = Math.ceil(LEVELS.length / 2);
+    LEVELS.forEach((d, i) => {
+      const b = document.createElement('button'); b.className = 'chip'; b.textContent = i + 1; b.dataset.i = i;
+      const best = save.best[d.id];
+      if (best) b.classList.add('done'); if (best && best <= PARS[d.id]) b.classList.add('best'); if (i === li) b.classList.add('cur');
+      b.setAttribute('aria-label', '第 ' + (i + 1) + ' 关' + (best ? '，已过，' + best + ' 步' : ''));
+      b.insertAdjacentHTML('beforeend', '<svg class="star" viewBox="0 0 24 24"><path d="M12 2.500l2.900 6 6.600.9-4.800 4.600 1.200 6.500L12 17.400 6.100 20.500l1.200-6.500L2.500 9.400l6.600-.9z"/></svg>');
+      b.addEventListener('click', () => { AU.init(); AU.reset(); b.blur(); setMode('play'); $('levels').classList.remove('show'); load(i); });
+      rows[i < cut ? 0 : 1].appendChild(b);
+    });
+  }
+  function openLevels() { if (mode === 'title') return; setMode('levels'); buildLevels(); $('levels').classList.add('show'); $('win').classList.remove('show'); }
+  function closeLevels() { setMode('play'); $('levels').classList.remove('show'); if (won) $('win').classList.add('show'); }
+  function startGame() { if (mode !== 'title') return; AU.init(); setMode('play'); $('title').classList.remove('show'); lastInput = now; }
+  function toggleMute() { save.mute = !save.mute; persist(); AU.init(); AU.setMute(save.mute); muteIcon(); }
+  function muteIcon() { $('sndOn').style.display = save.mute ? 'none' : ''; $('sndOff').style.display = save.mute ? '' : 'none'; }
+
+  const tap = (id, fn) => $(id).addEventListener('click', e => { e.stopPropagation(); AU.init(); if (e.detail > 0) e.currentTarget.blur(); fn(); });
+  tap('mimic', () => act('M')); tap('undo', undo); tap('restart', restart); tap('hint', showHint); tap('sound', toggleMute);
+  tap('levelBtn', openLevels); tap('closeLevels', closeLevels); tap('next', next); tap('again', () => load(li));
+  $('title').addEventListener('pointerdown', startGame);
+
+  const KEYS = { ArrowLeft: 'L', ArrowRight: 'R', ArrowUp: 'A', ArrowDown: 'T', a: 'L', d: 'R', w: 'A', s: 'T' };
+  addEventListener('keydown', e => {
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
+    const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+    document.body.classList.add('kbd'); AU.init();
+    if (mode === 'title') { if (k !== 'Tab' && k !== 'Shift') { startGame(); e.preventDefault(); } return; }
+    if (mode === 'levels') { if (k === 'Escape' || k === 'l') { closeLevels(); e.preventDefault(); } return; }
+    if (KEYS[k]) { act(KEYS[k]); e.preventDefault(); }
+    else if (k === ' ' || k === 'Enter' || k === 'e') {
+      const fe = document.activeElement;
+      if (k !== 'e' && fe && fe.tagName === 'BUTTON' && fe.offsetParent !== null) return;   // 焦点在看得见的按钮上：让按钮自己响应
+      won ? next() : act('M'); e.preventDefault();
+    }
+    else if (k === 'z' || k === 'u' || k === 'Backspace') { undo(); e.preventDefault(); }
+    else if (k === 'r') restart();
+    else if (k === 'h') showHint();
+    else if (k === 'm') toggleMute();
+    else if (k === 'Escape' || k === 'l') openLevels();
+  });
+
+  // 滑动：手指每滑过大半格走一步，可以按住一路滑
+  let drag = null;
+  cv.addEventListener('pointerdown', e => { AU.init(); if (mode !== 'play') return; drag = { x: e.clientX, y: e.clientY, id: e.pointerId, stepped: false }; try { cv.setPointerCapture(e.pointerId); } catch (err) { /* 忽略 */ } });
+  cv.addEventListener('pointermove', e => {
+    if (!drag || e.pointerId !== drag.id) return;
+    const dx = e.clientX - drag.x, dy = e.clientY - drag.y, th = Math.max(22, geo.c * 0.62);
+    if (Math.abs(dx) < th && Math.abs(dy) < th) return;
+    act(Math.abs(dx) > Math.abs(dy) ? (dx > 0 ? 'R' : 'L') : (dy < 0 ? 'A' : 'T'));
+    drag.x = e.clientX; drag.y = e.clientY; drag.stepped = true;
+  });
+  const endDrag = e => {
+    if (!drag || e.pointerId !== drag.id) return;
+    if (e.type === 'pointerup' && !drag.stepped && badge && Math.hypot(e.clientX - badge.x, e.clientY - badge.y) < badge.r * 1.8) act('M');   // 没滑动、点在小印上
+    drag = null;
+  };
+  cv.addEventListener('pointerup', endDrag); cv.addEventListener('pointercancel', endDrag);
+  document.addEventListener('contextmenu', e => e.preventDefault());
+
+  // ---------- 画 ----------
+  // 画法都在 riso.js。这里只把“现在走到哪一步、走到一半没有”换算成这一帧两只的姿势。
+  const SHAPE = RISO.SHAPE, SQ = 0.66, squash = k => [1 + 0.35 * k, 1 - SQ * k];
+  const ph = (u, a, b) => clamp((u - a) / (b - a), 0, 1), ease = t => t * t * (3 - 2 * t);
+  const spring = (v, amp, decay, freq) => amp * Math.exp(-decay * v) * Math.cos(v * TAU * freq) * (1 - v);   // 弹一下再收住
+  function view() { return { ctx, VW, VH, DPR, c: geo.c, bx: geo.bx, my: geo.my, gap: geo.gap, L, m: groundM, word: LEVELS[li] ? LEVELS[li].word : 'MIMIC' }; }
+  function landing(o, ld, l) {   /* 停下来以后。球：压一下晃两下。软的那只：上半身往前一冲再荡回来（竖着走就是一伸一缩） */
+    if (reduce || ld < 0 || ld > 0.7) return;
+    if (l.ball) { if (ld < 0.16) o.sq = squash(Math.sin(Math.PI * ld / 0.16) * 0.1); if (ld < 0.5) o.wob = 0.3 * Math.exp(-7 * ld) * Math.sin(ld * TAU * 3.2); return; }
+    if (!l.soft) return;
+    const d = Math.exp(-7 * ld), w = d * Math.sin(ld * TAU * 3), c = d * Math.cos(ld * TAU * 3);
+    if (l.dx) { o.lean = -l.dx * (l.slide ? 0.45 * w : 0.42 * c); o.sq = [1 - 0.06 * w, 1 + 0.08 * w]; }
+    else o.sq = [1 - 0.1 * l.dy * w, 1 + 0.17 * l.dy * w];
+  }
+  // 拟态的过程（u 是这一步走到几成）。
+  // 从样本学 = 盖印：样本跳到头上压一下，主角弹起来就是它的形状，身体晃两下。
+  // 隔镜交换 = 叠印：两只都压向镜面，弹起来形状互换。变回原形：自己抖两下，缩一下弹回去。
+  function morphPose(P, e, u) {
+    const o = P.o, from = SHAPE(e.from), to = SHAPE(e.to);
+    P.shape = u < 0.47 ? from : to; o.blink = false;
+    if (from === 'bird' || to === 'bird') o.hk = P.shape === to ? (to === 'bird' ? ph(u, 0.56, 0.85) : 0) : 1 - ph(u, 0.2, 0.36);   // 鸟被压下来，或者弹起来以后升上去
+    if (e.near.via === 'twin') {
+      const k = u < 0.22 ? -0.14 * Math.sin(Math.PI * ph(u, 0.03, 0.22)) : u < 0.56 ? ease(ph(u, 0.22, 0.38)) : 1 - backOut(ph(u, 0.56, 0.76));
+      o.sq = squash(k); P.lift = 0.07 - (0.07 + geo.gap / geo.c - 0.12) * clamp(k, 0, 1);
+      o.look = u < 0.24 ? [0, -0.03] : null; o.shut = u >= 0.26 && u < 0.62;
+      if (u >= 0.56) o.wob = spring(ph(u, 0.56, 1), 0.45, 3.5, 2.4) * ph(u, 0.56, 0.62);
+      return;
+    }
+    const k = u < 0.54 ? ease(ph(u, 0.30, 0.40)) : 1 - backOut(ph(u, 0.54, 0.74)); o.sq = squash(k); o.shut = u >= 0.29 && u < 0.6;
+    if (u >= 0.54) o.wob = spring(ph(u, 0.54, 1), 0.45, 3.5, 2.4) * ph(u, 0.54, 0.6);
+    if (u >= 0.39 && u < 0.72) P.splat = ph(u, 0.39, 0.72);
+    if (e.to === BLOB) { if (u < 0.3) o.lean = Math.sin(u / 0.3 * TAU * 2) * 0.22; return; }
+    o.look = u < 0.30 ? [e.near.dx * 0.022, e.near.dy * 0.028] : null;
+    const top = RISO.TOPH[P.shape] * (1 - SQ * Math.max(0, k)), sx = P.x + e.near.dx, sy = P.y + e.near.dy; let a, z, sq = null;
+    if (u < 0.30) { a = ease(ph(u, 0.04, 0.30)); z = RISO.TOPH[from] * a + 0.42 * Math.sin(Math.PI * a); if (u > 0.2) sq = [0.95, 1.07]; }   // 样本跳到头上
+    else if (u < 0.54) { a = 1; z = top; const hit = ph(u, 0.40, 0.54); sq = u < 0.40 ? [0.95, 1.07] : [1 + 0.1 * (1 - hit), 1 - 0.13 * (1 - hit)]; }   // 压下去
+    else { const b = ease(ph(u, 0.54, 0.82)); a = 1 - b; z = top * (1 - b) + 0.45 * Math.sin(Math.PI * b); }   // 被顶回原位
+    P.hide = sy * L.W + sx; P.hop = e.used != null && u >= 0.54 ? null : { f: e.near.f, x: lerp(sx, P.x, a), y: lerp(sy, P.y, a), z, sq, once: e.used != null };   /* 有裂纹的样本盖完就碎了，不回原位 */
+  }
+  function pose(h) {
+    const s = anim ? anim.from : S, W = L.W, v = vis[h];
+    const P = { x: s.p[h] % W, y: (s.p[h] / W) | 0, shape: SHAPE(s.f[h]), lift: 0.07, o: {}, hop: null, hide: -1, line: null, splat: null }, o = P.o;
+    const bt = now - v.blinkAt; if (bt > 0 && bt < 0.12) o.blink = true; if (bt > 0.12) v.blinkAt = now + 1.6 + Math.random() * 3.2;
+    if (!reduce) { const br = Math.sin(now * 2.6 + h * 1.7) * 0.016; o.sq = [1 - br, 1 + br]; if (P.shape === 'bird') { o.z = 0.025 * Math.sin(now * 4 + h); o.flap = Math.sin(now * 12 + h) * 0.4; } }
+    if (anim) {
+      const e = anim.ev[h], T = now - anim.t0, u = clamp(T / anim.dur, 0, 1);
+      if (e.k === 'move') {
+        const m = clamp(T / e.dur, 0, 1);
+        if (s.f[h] === BALL) {   // 球：一滚到底，整只跟着转
+          const k = Math.pow(m, 1.3), turns = Math.max(1, Math.round(e.n / 1.7)); P.x += e.dx * e.n * k; P.y += e.dy * e.n * k; o.sq = null; o.blink = false;
+          o.rot = -e.dx * TAU * turns * k; if (m > 0.05 && m < 1) P.line = { dx: e.dx, dy: e.dy, k: Math.sin(Math.PI * m) };
+          if (m >= 1) landing(o, T - e.dur, { ball: true });
+        } else if (s.f[h] === BIRD) {   // 鸟：平着飞过去，翅膀扇快一点
+          const k = ease(m); P.x += e.dx * k; P.y += e.dy * k; o.lean = e.dx * 0.25 * Math.sin(Math.PI * m); o.flap = Math.sin(now * 30) * 0.55; o.look = [e.dx * 0.02, e.dy * 0.02];
+        } else if (e.n > 1) {   // 原形踩上打滑的地砖：摊平了一路滑过去
+          const k = 1 - Math.pow(1 - m, 1.6), j = Math.sin(Math.PI * Math.min(1, m * 1.15)); P.x += e.dx * e.n * k; P.y += e.dy * e.n * k; o.sq = e.dx ? [1 + 0.2 * j, 1 - 0.16 * j] : [1 - 0.12 * j, 1 + 0.18 * j]; o.lean = e.dx * 0.5 * j; o.look = [e.dx * 0.02, e.dy * 0.02];
+          if (m > 0.05 && m < 0.9) P.line = { dx: e.dx, dy: e.dy, k: j }; if (m >= 1) landing(o, T - e.dur, { soft: true, dx: e.dx, dy: e.dy, slide: true });
+        } else {   // 原形：蠕动着走。前脚先抬起来探出去、身体拉长压低；后脚再收上来，背上拱起一道从尾走到头的波
+          const F = easeOut(ph(m, 0, 0.55)), R = ease(ph(m, 0.36, 1)), lead = F - R, pull = ph(m, 0.4, 1), arch = Math.sin(Math.PI * pull);
+          if (e.dx) {
+            P.x += e.dx * (F + R) / 2; o.sq = null;
+            o.crawl = { d: e.dx, ext: 0.52 * lead, flat: 0.22 * lead, arch: 0.3 * arch, at: lerp(0.1, 0.62, pull), lf: 0.09 * Math.sin(Math.PI * ph(m, 0, 0.4)), lr: 0.09 * Math.sin(Math.PI * ph(m, 0.45, 0.95)) };
+            o.lean = e.dx * (m < 0.5 ? 0.3 * Math.sin(Math.PI * m / 0.5) : -0.42 * ease(ph(m, 0.5, 1)));   /* 探出去时头留在后面，收上来时头往前冲 */
+          } else {   /* 竖着走：往远处是头先探过去，往镜子是脚先伸过去，再把另一头收上来；顺带左右扭一下 */
+            P.y += e.dy * (F + R) / 2 - 0.5 * lead * 0.27; o.crawl = { tall: 0.5 * lead, thin: 0.22 * lead };
+            o.sq = [1 + 0.1 * arch, 1 - 0.1 * arch]; o.lean = 0.32 * Math.sin(TAU * m);
+          }
+          o.look = [e.dx * 0.02, e.dy * 0.02]; o.blink = false; if (m >= 1) landing(o, T - e.dur, { soft: true, dx: e.dx, dy: e.dy });
+        }
+        if (e.slam && m >= 1) { const w = Math.sin(clamp((T - e.dur) / 0.1, 0, 1) * Math.PI); P.x += e.dx * w * 0.1; P.y += e.dy * w * 0.1; }
+      } else if (e.k === 'bump') { const w = Math.sin(u * Math.PI); P.x += e.dx * w * 0.12; P.y += e.dy * w * 0.12; o.look = [e.dx * 0.02, e.dy * 0.02]; if (P.shape === 'drop' || P.shape === 'rev') o.sq = e.dx ? [1 - 0.14 * w, 1 + 0.1 * w] : [1 + 0.1 * w, 1 - 0.12 * w]; }   // 走不动：探一下，软的那只在墙上挤扁一点
+      else if (e.k === 'stone') { const w = Math.sin(u * Math.PI); o.sq = [1 + 0.05 * w, 1 - 0.05 * w]; }   // 石头：只是绷一下
+      else if (e.k === 'morph') morphPose(P, e, u);
+      else if (e.k === 'deny') o.lean = Math.sin(u * Math.PI * 4) * 0.3 * (1 - u);
+      else if (anim.a === 'M') { const w = Math.sin(u * Math.PI); o.sq = [1 + 0.06 * w, 1 - 0.08 * w]; }
+    } else {
+      landing(o, now - land[h].t, land[h]);
+      const lk = links[h]; if (lk && !won) o.look = lk.via === 'twin' ? [0, -0.03] : [lk.dx * 0.022, lk.dy * 0.028];   // 能学的时候看着它
+      if (won && !reduce) { const tw = now - winAt; if (tw < 0.84) { const j = Math.abs(Math.sin(Math.PI * tw / 0.42)); o.z = 0.2 * j; o.sq = [1 - 0.06 * j, 1 + 0.09 * j]; } }
+    }
+    return P;
+  }
+  // 画面上现在该显示的掩码：地砖要等主角离开了才塌；靠有裂纹的样本变回原形时，样本在缩那一下的时候碎。
+  function visMask() {
+    if (!anim) return S.m | 0;
+    let m = anim.from.m | 0; const T = now - anim.t0, u = clamp(T / anim.dur, 0, 1), W = L.W;
+    anim.ev.forEach((e, h) => {
+      if (e.brk) e.brk.forEach(i => { const k = Math.round((i - anim.from.p[h]) / (e.dy * W + e.dx)); if (T >= e.dur * (k + 0.7) / e.n) m |= 1 << (L.d[h][i] - 1); });
+      if (e.used != null && (e.to !== BLOB || u >= 0.4)) m |= 1 << (L.d[h][e.used] - 1);
+    });
+    return m;
+  }
+  function syncGround() {
+    const vm = visMask(); if (vm === groundM) return;
+    const add = vm & ~groundM, W = L.W;
+    if (anim && add) for (let h = 0; h < 2; h++) for (let i = 0; i < W * L.H; i++) { const b = L.d[h][i]; if (!b || !((add >> (b - 1)) & 1)) continue;
+      if (L.t[h][i] === E.CRACK || anim.ev[h].to === BLOB) puffs.push({ h, x: i % W, y: (i / W) | 0, t0: now }); }
+    groundM = vm; ground = RISO.ground(view(), ground);
+  }
+  // 这一帧要画的全部状态
+  function scene() {
+    syncGround(); puffs = puffs.filter(p => now - p.t0 < 0.36);
+    const W = L.W, A = { ground, m: groundM, puffs: puffs.map(p => ({ h: p.h, x: p.x, y: p.y, u: (now - p.t0) / 0.36 })), cre: [], hop: [null, null], hide: [-1, -1], wig: [-1, -1], wigY: reduce ? 0 : Math.max(0, Math.sin(now * 9)), lines: [null, null], splat: [], blot: null, beam: null, burst: null, arrows: null };
+    for (let h = 0; h < 2; h++) {
+      const P = pose(h); A.cre.push(P); A.hop[h] = P.hop; A.hide[h] = P.hide;
+      if (P.line) A.lines[h] = { x: P.x, y: P.y, dx: P.line.dx, dy: P.line.dy, k: P.line.k };
+      if (P.splat != null) A.splat.push({ h, x: P.x, y: P.y, u: P.splat });
+    }
+    const Rn = L.rule ? [E.rules(L, S, 0), E.rules(L, S, 1)] : null; A.R = Rn;
+    A.doorUp = (ch, h) => { const R = Rn && Rn[h]; if (R && R.has('DOOR', 'OPEN')) return 0; if (R && R.has('DOOR', 'STOP')) return 1; return 1 - doorVis[ch]; };
+    if (L.rule) {   /* 词块：被推的那几块跟着主角一起挪；拼成句子的抬起来 */
+      A.words = [0, 1].map(h => { const on = new Set(); Rn[h].list.forEach(r => r.slice(2).forEach(k => on.add(k)));
+        const pu = {}; let u = 1; if (anim) { const e = anim.ev[h]; if (e && e.push) { u = ease(clamp((now - anim.t0) / (e.dur || anim.dur), 0, 1)); e.push.forEach(q => { pu[q.k] = q; }); } }
+        return S.w[h].map((i, k) => { let x = i % W, y = (i / W) | 0; const q = pu[k]; if (q) { x = lerp(q.from % W, x, u); y = lerp((q.from / W) | 0, y, u); } return { x, y, w: L.wo[h][k], on: on.has(k) }; }); });
+    }
+    A.plateDown = (h, i) => S.p[h] === i && S.f[h] !== E.BIRD && !(anim && anim.from.p[h] !== i && now - anim.t0 < anim.dur * 0.7);
+    A.onExit = [0, 1].map(h => E.winCell(L, S, h, S.p[h]) && S.p[h] === L.exit[h] && !(anim && anim.from.p[h] !== S.p[h] && now - anim.t0 < anim.dur * 0.8));
+    if (anim && anim.twin) {   // 隔镜交换：镜面上红蓝叠成紫色
+      const u = clamp((now - anim.t0) / anim.dur, 0, 1), x = S.p[0] % W;
+      A.blot = { x, k: u < 0.56 ? ease(ph(u, 0.27, 0.40)) : 1 - ease(ph(u, 0.56, 0.72)) }; if (u < 0.24) A.beam = { x, k: 1 + 0.5 * Math.sin(Math.PI * ph(u, 0, 0.24)) };
+    }
+    // 不写字的提示：能学的样本一跳一跳；隔镜正对时镜面上有套准标记（拟态键外面那圈虚线在样式表里）
+    if (!anim && !won) for (let h = 0; h < 2; h++) { const lk = links[h]; if (!lk) continue; if (lk.via === 'twin') A.beam = { x: S.p[h] % W, k: 1 }; else A.wig[h] = S.p[h] + lk.dy * W + lk.dx; }
+    badge = null;
+    if (!anim && !won && !save.taught) { const h = links[0] ? 0 : links[1] ? 1 : -1;   // 还没学过拟态：在能学的那只头顶上冒一颗小印
+      if (h >= 0) { const c = geo.c, r = clamp(c * 0.3, 18, 30); badge = A.badge = { x: geo.bx + ((S.p[h] % W) + 0.5) * c, y: geo.my + (h ? 1 : -1) * (geo.gap + (((S.p[h] / W) | 0) + 1.3) * c), r, t: reduce ? 0 : now }; } }
+    if (won && !reduce && now - winAt < 1) A.burst = now - winAt;
+    if (hint && now - hint.t0 >= 2.4) { hint = null; $('mimic').classList.remove('hinted'); }
+    if (hint && hint.a !== 'M' && !anim) A.arrows = { d: E.DIRS[hint.a], s: reduce ? 1 : 1 + 0.12 * Math.sin(now * 6) };
+    return A;
+  }
+  let titleC = 0;
+  function draw() {
+    if (mode === 'title') { const c = RISO.title(view(), now, reduce); if (c !== titleC) { titleC = c; document.documentElement.style.setProperty('--tc', c + 'px'); } return; }
+    RISO.frame(view(), scene());
+  }
+
+  function frame(ts) {
+    requestAnimationFrame(frame); const dt = Math.min(0.1, ts / 1000 - now); now = ts / 1000;
+    if (anim && queue.length) anim.t0 -= dt * 0.8;   // 后面还有指令在等：这一步放快
+    if (anim && now - anim.t0 >= anim.dur + (anim.ev.some(e => e.slam) ? 0.1 : 0)) {
+      anim.ev.forEach((e, h) => { if (e.k === 'move') land[h] = { t: anim.t0 + e.dur, ball: anim.from.f[h] === BALL, soft: anim.from.f[h] === BLOB || anim.from.f[h] === REV, dx: e.dx, dy: e.dy, slide: e.n > 1 }; });
+      anim = null; afterState();
+      if (E.isWin(L, S)) { queue = []; finish(); }
+      else if (queue.length) act(queue.shift());
+    }
+    if (mode === 'play' && !won && !anim && !hint && li < 4 && !save.best[LEVELS[li].id] && now - lastInput > ((li === 0 && steps === 0) || badge ? 2.5 : 6)) showHint(true);
+    const open = E.openMask(L, S);
+    for (let k = 0; k < 4; k++) { const tg = (open >> k) & 1; doorVis[k] = lerp(doorVis[k], tg, 0.3); }
+    draw();
+  }
+
+  // ---------- 启动（在 Claude 里换版本时保住进度）----------
+  function start(data) {
+    load(data && Number.isInteger(data.li) ? data.li : clamp(save.cur | 0, 0, LEVELS.length - 1), true);
+    if (data && typeof data.moves === 'string') { for (const a of data.moves) { const r = E.step(L, S, a); if (r.changed) { hist.push({ s: S, steps }); S = r.s; steps++; moves += a; } } afterState(); hud(); if (data.playing) { setMode('play'); $('title').classList.remove('show'); } }
+    setMode(mode); muteIcon(); if (matchMedia('(hover: hover) and (pointer: fine)').matches) document.body.classList.add('kbd');
+    requestAnimationFrame(frame);
+  }
+  const hot = window.claude && window.claude.hot;
+  if (hot && hot.snapshot) hot.snapshot(() => ({ li, moves, playing: mode !== 'title' }));
+  if (hot && hot.ready) hot.ready(start); else start((hot && hot.data) || {});
+
+  
+})();
+
+</script>
+</body>
+</html>
